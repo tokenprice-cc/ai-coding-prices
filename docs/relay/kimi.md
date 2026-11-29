@@ -1,14 +1,14 @@
 ---
 title: "Kimi API 中转站排行（每日更新）"
-description: "1,784 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
+description: "1,781 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
 permalink: /relay/kimi/
 ---
 
 # Kimi API 中转站排行
 
-> 1,784 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
+> 1,781 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
 
-数据更新：2026-11-28 16:12（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/kimi)
+数据更新：2026-11-29 16:51（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/kimi)
 
 ## 每百万词元价格（人民币）
 
@@ -24,34 +24,34 @@ permalink: /relay/kimi/
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.6x | — | 100% | 124 |
 | 官方合作（固定第 1，不参与排名） | VM2 | vm2.pro | 1.2x | — | 100% | 39 |
-| 1 | momo | momoapi.xin | 0.05x | -92% | 100% | 185 |
-| 2 | ZLKpro api | api.zlkpro.tech | 0.05x | -92% | 100% | 96 |
-| 3 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 82 |
-| 4 | Sub2API | qwer069.com | 0.05x | -92% | 100% | 19 |
-| 5 | 百分之五 | ai.hdd.sb | 0.05x | -92% | 100% | 15 |
-| 6 | AI算力超市 | aiapi.market | 0.05x | -92% | 100% | 226 |
-| 7 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 129 |
-| 8 | 二五云API | ai.idcidiot.com | 0.05x | -92% | 100% | 72 |
+| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -92% | 100% | 201 |
+| 2 | momo | momoapi.xin | 0.05x | -92% | 100% | 188 |
+| 3 | ZLKpro api | api.zlkpro.tech | 0.05x | -92% | 100% | 98 |
+| 4 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 80 |
+| 5 | Sub2API | qwer069.com | 0.05x | -92% | 100% | 19 |
+| 6 | 百分之五 | ai.hdd.sb | 0.05x | -92% | 100% | 15 |
+| 7 | AI算力超市 | aiapi.market | 0.05x | -92% | 100% | 255 |
+| 8 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 129 |
 | 9 | 平价api | api.asdfas.party | 0.05x | -92% | 100% | 86 |
-| 10 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 80 |
-| 11 | 星舟API | ai.070798.xyz | 0.05x | -92% | 100% | 61 |
-| 12 | Uno Router | api.unorouter.com | 0.054x | -91% | 100% | 136 |
-| 13 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
-| 14 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 100% | 177 |
-| 15 | Super Subscribe | supersubscribe689.com | 0.057x | -91% | 100% | 59 |
-| 16 | 西宫API | xigong.cloud | 0.057x | -91% | 85% | 108 |
-| 17 | Top API | topapi.io | 0.057x | -90% | 100% | 48 |
-| 18 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
-| 19 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 174 |
-| 20 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 166 |
-| 21 | YUapi | yuaiapi.com | 0.06x | -90% | 100% | 144 |
-| 22 | RelayCore | api-us.relaycore.cn | 0.06x | -90% | 100% | 97 |
-| 23 | 梦幻API | mhapi.net | 0.06x | -90% | 100% | 80 |
-| 24 | YMeng CC | ymeng.cc | 0.06x | -90% | 100% | 61 |
-| 25 | Z30 Ai | z30.top | 0.06x | -90% | 100% | 38 |
-| 26 | KELISIAPI | api.kelisiai.pro | 0.06x | -90% | 100% | 23 |
-| 27 | 靈耀API | api.lingyaoai.com | 0.06x | -90% | 100% | 35 |
-| 28 | Xinyue AI｜把未来装进口袋 | xinyue.mom | 0.06x | -90% | 100% | 236 |
+| 10 | 木瓜 API | api.mugua.link | 0.05x | -92% | 100% | 45 |
+| 11 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 84 |
+| 12 | 星舟API | ai.070798.xyz | 0.05x | -92% | 100% | 61 |
+| 13 | Uno Router | api.unorouter.com | 0.054x | -91% | 100% | 142 |
+| 14 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
+| 15 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 100% | 178 |
+| 16 | Super Subscribe | supersubscribe689.com | 0.057x | -91% | 100% | 59 |
+| 17 | 西宫API | xigong.cloud | 0.057x | -91% | 96% | 108 |
+| 18 | Top API | topapi.io | 0.057x | -90% | 100% | 48 |
+| 19 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
+| 20 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 176 |
+| 21 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 170 |
+| 22 | YUapi | api.yuaiapi.com | 0.06x | -90% | 100% | 144 |
+| 23 | RelayCore | api-us.relaycore.cn | 0.06x | -90% | 100% | 93 |
+| 24 | 梦幻API | mhapi.net | 0.06x | -90% | 100% | 80 |
+| 25 | YMeng CC | ymeng.cc | 0.06x | -90% | 100% | 61 |
+| 26 | Z30 Ai | z30.top | 0.06x | -90% | 100% | 38 |
+| 27 | KELISIAPI | api.kelisiai.pro | 0.06x | -90% | 100% | 23 |
+| 28 | 靈耀API | api.lingyaoai.com | 0.06x | -90% | 100% | 35 |
 
 完整榜单：[https://tokenprice.cc/relay/kimi](https://tokenprice.cc/relay/kimi)
 

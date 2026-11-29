@@ -1,14 +1,14 @@
 ---
 title: "智谱 GLM API 中转站排行（每日更新）"
-description: "1,882 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
+description: "1,884 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
 permalink: /relay/glm/
 ---
 
 # 智谱 GLM API 中转站排行
 
-> 1,882 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
+> 1,884 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
 
-数据更新：2026-11-28 16:12（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/glm)
+数据更新：2026-11-29 16:51（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/glm)
 
 ## 每百万词元价格（人民币）
 
@@ -24,34 +24,34 @@ permalink: /relay/glm/
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.6x | — | 100% | 124 |
 | 官方合作（固定第 1，不参与排名） | VM2 | vm2.pro | 1.2x | — | 100% | 39 |
-| 1 | VC | sub.vcnovb.cn | 0.05x | -92% | 100% | 147 |
-| 2 | Pixel API | api.ai-pixel.online | 0.05x | -92% | 100% | 110 |
-| 3 | ZLKpro api | api.zlkpro.tech | 0.05x | -92% | 100% | 96 |
-| 4 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 82 |
-| 5 | 遂人 API | api.haokun.de | 0.05x | -92% | 100% | 75 |
-| 6 | 星月API | api.xingyueapi.com | 0.05x | -92% | 100% | 46 |
-| 7 | Kunkunout API | api.kunkunout.cn | 0.05x | -92% | 100% | 27 |
-| 8 | Sub2API | qwer069.com | 0.05x | -92% | 100% | 19 |
-| 9 | 百分之五 | ai.hdd.sb | 0.05x | -92% | 100% | 15 |
-| 10 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 129 |
-| 11 | 平价api | api.asdfas.party | 0.05x | -92% | 100% | 86 |
-| 12 | 摆烂中转站 | api.bailan.store | 0.05x | -92% | 100% | 37 |
-| 13 | TNTAPI | tntapi.com | 0.05x | -92% | 100% | 70 |
-| 14 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 80 |
-| 15 | 星舟API | ai.070798.xyz | 0.05x | -92% | 100% | 61 |
-| 16 | 方长 | aikey.top | 0.05x | -92% | 96% | 62 |
-| 17 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
-| 18 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 100% | 177 |
-| 19 | Vector | huablog.org | 0.055x | -91% | 100% | 86 |
-| 20 | 西宫API | xigong.cloud | 0.057x | -91% | 85% | 108 |
-| 21 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
-| 22 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 174 |
-| 23 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 166 |
-| 24 | YUapi | yuaiapi.com | 0.06x | -90% | 100% | 144 |
-| 25 | LLM Hub | claude.llmhub.ltd | 0.06x | -90% | 100% | 99 |
-| 26 | RelayCore | api-us.relaycore.cn | 0.06x | -90% | 100% | 97 |
-| 27 | ST-API | api.aiigo.cloud | 0.06x | -90% | 100% | 81 |
-| 28 | 梦幻API | mhapi.net | 0.06x | -90% | 100% | 80 |
+| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -92% | 100% | 201 |
+| 2 | VC | sub.vcnovb.cn | 0.05x | -92% | 100% | 144 |
+| 3 | Pixel API | api.ai-pixel.online | 0.05x | -92% | 100% | 112 |
+| 4 | ZLKpro api | api.zlkpro.tech | 0.05x | -92% | 100% | 98 |
+| 5 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 80 |
+| 6 | 遂人 API | api.haokun.de | 0.05x | -92% | 100% | 75 |
+| 7 | 星月API | api.xingyueapi.com | 0.05x | -92% | 100% | 46 |
+| 8 | Kunkunout API | api.kunkunout.cn | 0.05x | -92% | 100% | 27 |
+| 9 | WeiLai.Chat - 未来中转，智在必达 | api.weilai.chat | 0.05x | -92% | 100% | 25 |
+| 10 | Sub2API | qwer069.com | 0.05x | -92% | 100% | 19 |
+| 11 | 百分之五 | ai.hdd.sb | 0.05x | -92% | 100% | 15 |
+| 12 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 129 |
+| 13 | 平价api | api.asdfas.party | 0.05x | -92% | 100% | 86 |
+| 14 | TNTAPI | tntapi.com | 0.05x | -92% | 100% | 70 |
+| 15 | 木瓜 API | api.mugua.link | 0.05x | -92% | 100% | 45 |
+| 16 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 84 |
+| 17 | 星舟API | ai.070798.xyz | 0.05x | -92% | 100% | 61 |
+| 18 | 方长 | aikey.top | 0.05x | -92% | 99% | 62 |
+| 19 | 摆烂中转站 | api.bailan.store | 0.05x | -92% | 91% | 37 |
+| 20 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
+| 21 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 100% | 178 |
+| 22 | Vector | huablog.org | 0.055x | -91% | 100% | 87 |
+| 23 | 西宫API | xigong.cloud | 0.057x | -91% | 96% | 108 |
+| 24 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
+| 25 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 176 |
+| 26 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 170 |
+| 27 | YUapi | api.yuaiapi.com | 0.06x | -90% | 100% | 144 |
+| 28 | LLM Hub | llmhub.uk | 0.06x | -90% | 100% | 99 |
 
 完整榜单：[https://tokenprice.cc/relay/glm](https://tokenprice.cc/relay/glm)
 

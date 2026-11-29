@@ -1,21 +1,21 @@
 ---
 title: "Gemini API 中转站排行（每日更新）"
-description: "2,044 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。"
+description: "2,058 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。"
 permalink: /relay/gemini/
 ---
 
 # Gemini API 中转站排行
 
-> 2,044 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。
+> 2,058 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。
 
-数据更新：2026-11-28 16:12（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/gemini)
+数据更新：2026-11-29 16:51（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/gemini)
 
 ## 每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 |
 | --- | --- | --- | --- | --- | --- | --- |
 | gemini-4-argon | ¥13.3 | ¥66.7 | ¥0.2 | ¥1 | ¥1.6 | ¥8 |
-| gemini-4-hydrogen | ¥10 | ¥50 | ¥0.15 | ¥0.75 | ¥1.2 | ¥6 |
+| gemini-4-hydrogen | ¥10 | ¥50.1 | ¥0.15 | ¥0.75 | ¥1.2 | ¥6 |
 | gemini-4-carbon | ¥13.3 | ¥66.7 | ¥0.2 | ¥1 | ¥1.6 | ¥8 |
 
 ## 倍率最低的前 30 名
@@ -24,34 +24,34 @@ permalink: /relay/gemini/
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.5x | — | 100% | 124 |
 | 1 | Offices AI | officesai.top | 0.1x | -88% | 100% | 168 |
-| 2 | New API | api.xiaoyaoxx.cn | 0.1x | -88% | 100% | 131 |
-| 3 | 云影 API | zl.yyapi.cloud | 0.1x | -88% | 100% | 121 |
-| 4 | ZLKpro api | api.zlkpro.tech | 0.1x | -88% | 100% | 96 |
-| 5 | 天才第一步-歪歪纸尿裤 | ai.939593.xyz | 0.1x | -88% | 100% | 94 |
-| 6 | NikoAPI | nikoapi.xyz | 0.1x | -88% | 100% | 88 |
-| 7 | ST-API | api.aiigo.cloud | 0.1x | -88% | 100% | 81 |
+| 2 | New API | api.xiaoyaoxx.cn | 0.1x | -88% | 100% | 143 |
+| 3 | 云影 API | zl.yyapi.cloud | 0.1x | -88% | 100% | 115 |
+| 4 | ZLKpro api | api.zlkpro.tech | 0.1x | -88% | 100% | 98 |
+| 5 | NikoAPI | nikoapi.xyz | 0.1x | -88% | 100% | 87 |
+| 6 | 天才第一步-歪歪纸尿裤 | ai.939593.xyz | 0.1x | -88% | 100% | 84 |
+| 7 | ST-API | api.aiigo.cloud | 0.1x | -88% | 100% | 82 |
 | 8 | 梦幻API | mhapi.net | 0.1x | -88% | 100% | 80 |
-| 9 | Deer Codex | api.codexopenai.cloud | 0.1x | -88% | 100% | 54 |
-| 10 | XingWan Club | xingwan.store | 0.1x | -88% | 100% | 42 |
-| 11 | AI算力超市 | aiapi.market | 0.1x | -88% | 100% | 226 |
-| 12 | NLAPI | newapi.relayport17.asia | 0.1x | -88% | 100% | 87 |
-| 13 | 水果的API | newapi.wad4614.cn | 0.1x | -88% | 100% | 48 |
-| 14 | 章鱼公益平台 | zhangyuapi.com | 0.1x | -88% | 100% | 53 |
-| 15 | Cang API | sub2.palerock.cn | 0.1x | -88% | 100% | 22 |
-| 16 | OKINTO 模型网关 | api.okinto.com | 0.1x | -88% | 100% | 51 |
-| 17 | 6345ywz API | api.6345ywz.cn | 0.1x | -88% | 100% | 182 |
-| 18 | 极客API中转站 | xckjj.com | 0.1x | -88% | 92% | 108 |
-| 19 | ComputChat | comput.chat | 0.1x | -88% | 91% | 208 |
-| 20 | 云枢AI | yunshuaiapi.com | 0.1x | -88% | 78% | 188 |
-| 21 | 中转API | api.apizoo.top | 0.1x | -87% | 100% | 315 |
-| 22 | AnyAIGC | anyaigc.ai | 0.1x | -87% | 100% | 315 |
-| 23 | 西瓜皮API | xiguapi.icu | 0.1x | -87% | 100% | 315 |
-| 24 | 超参池 | cc2.cx | 0.1x | -87% | 99% | 418 |
-| 25 | ZhongY API | ai.zhongygod.com | 0.11x | -86% | 100% | 201 |
-| 26 | Aoen API | newapi.aoenan.com | 0.11x | -86% | 89% | 59 |
+| 9 | Buzz · AI | buzzai.cc | 0.1x | -88% | 100% | 55 |
+| 10 | Deer Codex | api.codexopenai.cloud | 0.1x | -88% | 100% | 54 |
+| 11 | XingWan Club | xingwan.store | 0.1x | -88% | 100% | 42 |
+| 12 | AI算力超市 | aiapi.market | 0.1x | -88% | 100% | 255 |
+| 13 | NLAPI | newapi.relayport17.asia | 0.1x | -88% | 100% | 87 |
+| 14 | 水果的API | newapi.wad4614.cn | 0.1x | -88% | 100% | 48 |
+| 15 | 章鱼公益平台 | zhangyuapi.com | 0.1x | -88% | 100% | 53 |
+| 16 | Cang API | sub2.palerock.cn | 0.1x | -88% | 100% | 22 |
+| 17 | OKINTO 模型网关 | api.okinto.com | 0.1x | -88% | 100% | 47 |
+| 18 | 6345ywz API | api.6345ywz.cn | 0.1x | -88% | 100% | 182 |
+| 19 | 极客API中转站 | xckjj.com | 0.1x | -88% | 98% | 108 |
+| 20 | ComputChat | comput.chat | 0.1x | -88% | 98% | 208 |
+| 21 | 云枢AI | yunshuaiapi.com | 0.1x | -88% | 72% | 188 |
+| 22 | 中转API | api.apizoo.top | 0.1x | -87% | 100% | 315 |
+| 23 | AnyAIGC | anyaigc.ai | 0.1x | -87% | 100% | 315 |
+| 24 | 西瓜皮API | xiguapi.icu | 0.1x | -87% | 100% | 315 |
+| 25 | 超参池 | cc2.cx | 0.1x | -87% | 100% | 420 |
+| 26 | Aoen API | newapi.aoenan.com | 0.11x | -86% | 97% | 59 |
 | 27 | 88API | api.88api.shop | 0.11x | -86% | 100% | 315 |
 | 28 | 梨子中转API | youziapi.com | 0.11x | -86% | 100% | 315 |
-| 29 | 无限API | infai.cc | 0.12x | -85% | 100% | 315 |
+| 29 | Hurricane Engine | api.videoimagent.com | 0.11x | -86% | 68% | 315 |
 
 完整榜单：[https://tokenprice.cc/relay/gemini](https://tokenprice.cc/relay/gemini)
 

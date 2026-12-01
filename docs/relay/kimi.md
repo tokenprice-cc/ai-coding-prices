@@ -1,14 +1,14 @@
 ---
 title: "Kimi 中转站推荐排行榜（每日更新）"
-description: "1,776 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
+description: "1,775 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
 permalink: /relay/kimi/
 ---
 
 # Kimi 中转站推荐与排行
 
-> 1,776 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
+> 1,775 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
 
-数据更新：2026-11-30 16:48（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/kimi)
+数据更新：2026-12-02 01:04（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/kimi)
 
 ## Kimi 中转站精选推荐
 
@@ -16,22 +16,22 @@ permalink: /relay/kimi/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | WC AI | ai.wcapis.com | 0.12x | 100% | 64 | 37 | https://tokenprice.cc/llm-gateway/ai-wcapis-com |
-| 2 | New API | apijing.com | 0.12x | 100% | 245 | 36 | https://tokenprice.cc/llm-gateway/apijing-com |
-| 3 | 怪兽Chat | chat.openapi.wang | 0.12x | 100% | 202 | 36 | https://tokenprice.cc/llm-gateway/chat-openapi-wang |
-| 4 | x-llm | x-llm.cc | 0.12x | 100% | 113 | 36 | https://tokenprice.cc/llm-gateway/x-llm-cc |
-| 5 | Vector | huablog.xyz | 0.12x | 100% | 81 | 36 | https://tokenprice.cc/llm-gateway/huablog-xyz |
-| 6 | Wahaapi | wahaapi.top | 0.12x | 100% | 47 | 36 | https://tokenprice.cc/llm-gateway/wahaapi-top |
-| 7 | 启明星 | tk666ai.com | 0.12x | 100% | 40 | 36 | https://tokenprice.cc/llm-gateway/tk666ai-com |
-| 8 | FastVibe | api.fastvibe.dev | 0.12x | 100% | 39 | 36 | https://tokenprice.cc/llm-gateway/fastvibe-dev |
-| 9 | 悟空API | wkapi.shop | 0.12x | 100% | 34 | 36 | https://tokenprice.cc/llm-gateway/wkapi-shop |
-| 10 | Vote | ai.vote520.com | 0.12x | 100% | 26 | 36 | https://tokenprice.cc/llm-gateway/ai-vote520-com |
+| 1 | New API | apijing.com | 0.12x | 100% | 249 | 38 | https://tokenprice.cc/llm-gateway/apijing-com |
+| 2 | 怪兽Chat | chat.openapi.wang | 0.12x | 100% | 202 | 38 | https://tokenprice.cc/llm-gateway/chat-openapi-wang |
+| 3 | x-llm | x-llm.cc | 0.12x | 100% | 145 | 38 | https://tokenprice.cc/llm-gateway/x-llm-cc |
+| 4 | Vector | huablog.xyz | 0.12x | 100% | 81 | 38 | https://tokenprice.cc/llm-gateway/huablog-xyz |
+| 5 | WC AI | ai.wcapis.com | 0.12x | 100% | 64 | 38 | https://tokenprice.cc/llm-gateway/ai-wcapis-com |
+| 6 | Wahaapi | wahaapi.top | 0.12x | 100% | 47 | 38 | https://tokenprice.cc/llm-gateway/wahaapi-top |
+| 7 | 启明星 | api.aisj.ai | 0.12x | 100% | 40 | 38 | https://tokenprice.cc/llm-gateway/aisj-ai |
+| 8 | FastVibe | api.fastvibe.dev | 0.12x | 100% | 39 | 38 | https://tokenprice.cc/llm-gateway/fastvibe-dev |
+| 9 | 悟空API | wkapi.pro | 0.12x | 100% | 34 | 38 | https://tokenprice.cc/llm-gateway/wkapi-pro |
+| 10 | Vote | ai.vote520.com | 0.12x | 100% | 26 | 38 | https://tokenprice.cc/llm-gateway/ai-vote520-com |
 
 ## 每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 |
 | --- | --- | --- | --- | --- | --- | --- |
-| kimi-k3.1-pro | ¥13.3 | ¥66.6 | ¥0.1 | ¥0.5 | ¥1.2 | ¥6 |
+| kimi-k3.1-pro | ¥13.3 | ¥66.7 | ¥0.1 | ¥0.5 | ¥1.2 | ¥6 |
 | kimi-k3 | ¥20 | ¥100 | ¥0.15 | ¥0.75 | ¥1.8 | ¥9 |
 | kimi-k2.7-code | ¥6.33 | ¥26.7 | ¥0.05 | ¥0.2 | ¥0.57 | ¥2.4 |
 
@@ -41,34 +41,34 @@ permalink: /relay/kimi/
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.6x | — | 100% | 124 |
 | 官方合作（固定第 1，不参与排名） | VM2 | vm2.pro | 1.2x | — | 100% | 39 |
-| 1 | ZhongY API | ai.zhongygod.com | 0.05x | -92% | 100% | 210 |
-| 2 | momo | momoapi.xin | 0.05x | -92% | 100% | 183 |
-| 3 | ThinkingCODE | thinkingcode.uk | 0.05x | -92% | 100% | 130 |
-| 4 | ZLKpro api | api.zlkpro.tech | 0.05x | -92% | 100% | 97 |
-| 5 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 81 |
+| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -92% | 100% | 199 |
+| 2 | momo | momoapi.xin | 0.05x | -92% | 100% | 171 |
+| 3 | ZLKpro api | zlkpro.tech | 0.05x | -92% | 100% | 99 |
+| 4 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 81 |
+| 5 | Oreniva | api.oreniva.com | 0.05x | -92% | 100% | 65 |
 | 6 | Sub2API | qwer069.com | 0.05x | -92% | 100% | 19 |
 | 7 | 百分之五 | ai.hdd.sb | 0.05x | -92% | 100% | 15 |
-| 8 | AI算力超市 | aiapi.market | 0.05x | -92% | 100% | 274 |
-| 9 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 128 |
+| 8 | AI算力超市 | aiapi.market | 0.05x | -92% | 100% | 311 |
+| 9 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 124 |
 | 10 | 平价api | api.asdfas.party | 0.05x | -92% | 100% | 92 |
-| 11 | 木瓜 API | api.mugua.link | 0.05x | -92% | 100% | 46 |
-| 12 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 84 |
+| 11 | 木瓜 API | api.mugua.link | 0.05x | -92% | 100% | 44 |
+| 12 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 80 |
 | 13 | 星舟API | ai.070798.xyz | 0.05x | -92% | 100% | 61 |
-| 14 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
-| 15 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 100% | 181 |
-| 16 | Super Subscribe | supersubscribe689.com | 0.057x | -91% | 100% | 56 |
-| 17 | 西宫API | xigong.cloud | 0.057x | -91% | 99% | 99 |
-| 18 | Top API | topapi.io | 0.057x | -90% | 100% | 48 |
-| 19 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
-| 20 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 176 |
-| 21 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 168 |
-| 22 | 夜总会 | api.yezonghui.org | 0.06x | -90% | 100% | 164 |
-| 23 | YUapi | api.yuaiapi.com | 0.06x | -90% | 100% | 144 |
-| 24 | RelayCore | api.relaycore.cn | 0.06x | -90% | 100% | 93 |
-| 25 | 梦幻API | mhapi.net | 0.06x | -90% | 100% | 80 |
-| 26 | YMeng CC | ymeng.cc | 0.06x | -90% | 100% | 61 |
-| 27 | Z30 Ai | z30.top | 0.06x | -90% | 100% | 38 |
-| 28 | KELISIAPI | api.kelisiai.pro | 0.06x | -90% | 100% | 23 |
+| 14 | 杂鱼API中转 | api.zayuapi.com | 0.05x | -92% | 100% | 100 |
+| 15 | 421 | token.54421666.xyz | 0.05x | -92% | 100% | 66 |
+| 16 | 西宫API | xigong.cloud | 0.05x | -92% | 100% | 99 |
+| 17 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
+| 18 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 91% | 181 |
+| 19 | Super Subscribe | supersubscribe689.com | 0.057x | -91% | 100% | 56 |
+| 20 | Top API | topapi.io | 0.057x | -90% | 100% | 48 |
+| 21 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
+| 22 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 180 |
+| 23 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 171 |
+| 24 | 夜总会 | api.yezonghui.org | 0.06x | -90% | 100% | 164 |
+| 25 | YUapi | yuaiapi.com | 0.06x | -90% | 100% | 142 |
+| 26 | RelayCore | api-us.relaycore.cn | 0.06x | -90% | 100% | 101 |
+| 27 | 梦幻API | mhapi.net | 0.06x | -90% | 100% | 80 |
+| 28 | YMeng CC | ymeng.cc | 0.06x | -90% | 100% | 61 |
 
 完整榜单：[https://tokenprice.cc/relay/kimi](https://tokenprice.cc/relay/kimi)
 

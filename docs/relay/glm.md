@@ -1,14 +1,14 @@
 ---
 title: "智谱 GLM 中转站推荐排行榜（每日更新）"
-description: "1,885 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
+description: "1,884 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。"
 permalink: /relay/glm/
 ---
 
 # 智谱 GLM 中转站推荐与排行
 
-> 1,885 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
+> 1,884 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.6x。
 
-数据更新：2026-11-30 16:48（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/glm)
+数据更新：2026-12-02 01:04（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/glm)
 
 ## 智谱 GLM 中转站精选推荐
 
@@ -16,16 +16,16 @@ permalink: /relay/glm/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | New API | apijing.com | 0.12x | 100% | 245 | 36 | https://tokenprice.cc/llm-gateway/apijing-com |
-| 2 | 怪兽Chat | chat.openapi.wang | 0.12x | 100% | 202 | 36 | https://tokenprice.cc/llm-gateway/chat-openapi-wang |
-| 3 | x-llm | x-llm.cc | 0.12x | 100% | 113 | 36 | https://tokenprice.cc/llm-gateway/x-llm-cc |
-| 4 | Wahaapi | wahaapi.top | 0.12x | 100% | 47 | 36 | https://tokenprice.cc/llm-gateway/wahaapi-top |
-| 5 | 启明星 | tk666ai.com | 0.12x | 100% | 40 | 36 | https://tokenprice.cc/llm-gateway/tk666ai-com |
-| 6 | FastVibe | api.fastvibe.dev | 0.12x | 100% | 39 | 36 | https://tokenprice.cc/llm-gateway/fastvibe-dev |
-| 7 | 悟空API | wkapi.shop | 0.12x | 100% | 34 | 36 | https://tokenprice.cc/llm-gateway/wkapi-shop |
-| 8 | Vote | ai.vote520.com | 0.12x | 100% | 26 | 36 | https://tokenprice.cc/llm-gateway/ai-vote520-com |
-| 9 | 云帮 | ai.yunbang.pro | 0.12x | 100% | 22 | 36 | https://tokenprice.cc/llm-gateway/ai-yunbang-pro |
-| 10 | 顾得api | api.llmgw.xyz | 0.12x | 100% | 95 | 36 | https://tokenprice.cc/llm-gateway/llmgw-xyz |
+| 1 | New API | apijing.com | 0.12x | 100% | 249 | 38 | https://tokenprice.cc/llm-gateway/apijing-com |
+| 2 | 怪兽Chat | chat.openapi.wang | 0.12x | 100% | 202 | 38 | https://tokenprice.cc/llm-gateway/chat-openapi-wang |
+| 3 | x-llm | x-llm.cc | 0.12x | 100% | 145 | 38 | https://tokenprice.cc/llm-gateway/x-llm-cc |
+| 4 | Wahaapi | wahaapi.top | 0.12x | 100% | 47 | 38 | https://tokenprice.cc/llm-gateway/wahaapi-top |
+| 5 | 启明星 | api.aisj.ai | 0.12x | 100% | 40 | 38 | https://tokenprice.cc/llm-gateway/aisj-ai |
+| 6 | FastVibe | api.fastvibe.dev | 0.12x | 100% | 39 | 38 | https://tokenprice.cc/llm-gateway/fastvibe-dev |
+| 7 | 悟空API | wkapi.pro | 0.12x | 100% | 34 | 38 | https://tokenprice.cc/llm-gateway/wkapi-pro |
+| 8 | Vote | ai.vote520.com | 0.12x | 100% | 26 | 38 | https://tokenprice.cc/llm-gateway/ai-vote520-com |
+| 9 | 云帮 | ai.yunbang.pro | 0.12x | 100% | 22 | 38 | https://tokenprice.cc/llm-gateway/ai-yunbang-pro |
+| 10 | 顾得api | api.llmgw.xyz | 0.12x | 100% | 91 | 38 | https://tokenprice.cc/llm-gateway/llmgw-xyz |
 
 ## 每百万词元价格（人民币）
 
@@ -39,36 +39,36 @@ permalink: /relay/glm/
 
 | 排名 | 站点 | 网址 | 实际倍率 | 比中位 | 可用性 | 模型数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.35x | — | 100% | 115 |
+| 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.15x | — | 100% | 122 |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.6x | — | 100% | 124 |
 | 官方合作（固定第 1，不参与排名） | VM2 | vm2.pro | 1.2x | — | 100% | 39 |
-| 1 | ZhongY API | ai.zhongygod.com | 0.05x | -92% | 100% | 210 |
-| 2 | ThinkingCODE | thinkingcode.uk | 0.05x | -92% | 100% | 130 |
-| 3 | VC | sub.vcnovb.cn | 0.05x | -92% | 100% | 130 |
-| 4 | Pixel API | api.ai-pixel.online | 0.05x | -92% | 100% | 114 |
-| 5 | ZLKpro api | api.zlkpro.tech | 0.05x | -92% | 100% | 97 |
-| 6 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 81 |
-| 7 | 遂人 API | api.haokun.de | 0.05x | -92% | 100% | 75 |
+| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -92% | 100% | 199 |
+| 2 | VC | sub.vcnovb.cn | 0.05x | -92% | 100% | 145 |
+| 3 | Pixel API | api.ai-pixel.online | 0.05x | -92% | 100% | 122 |
+| 4 | ZLKpro api | zlkpro.tech | 0.05x | -92% | 100% | 99 |
+| 5 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -92% | 100% | 81 |
+| 6 | 遂人 API | api.haokun.de | 0.05x | -92% | 100% | 75 |
+| 7 | Oreniva | api.oreniva.com | 0.05x | -92% | 100% | 65 |
 | 8 | 星月API | api.xingyueapi.com | 0.05x | -92% | 100% | 46 |
 | 9 | Kunkunout API | api.kunkunout.cn | 0.05x | -92% | 100% | 27 |
 | 10 | Sub2API | qwer069.com | 0.05x | -92% | 100% | 19 |
 | 11 | 百分之五 | ai.hdd.sb | 0.05x | -92% | 100% | 15 |
-| 12 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 128 |
+| 12 | Kimera奇美拉 API | kimera.cc | 0.05x | -92% | 100% | 124 |
 | 13 | 平价api | api.asdfas.party | 0.05x | -92% | 100% | 92 |
 | 14 | TNTAPI | tntapi.com | 0.05x | -92% | 100% | 70 |
-| 15 | 木瓜 API | api.mugua.link | 0.05x | -92% | 100% | 46 |
-| 16 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 84 |
+| 15 | 木瓜 API | api.mugua.link | 0.05x | -92% | 100% | 44 |
+| 16 | 毛豆API | maodouapi.cc | 0.05x | -92% | 100% | 80 |
 | 17 | 星舟API | ai.070798.xyz | 0.05x | -92% | 100% | 61 |
-| 18 | 方长 | aikey.top | 0.05x | -92% | 100% | 62 |
-| 19 | 摆烂中转站 | api.bailan.store | 0.05x | -92% | 87% | 37 |
-| 20 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
-| 21 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 100% | 181 |
-| 22 | Vector | huablog.xyz | 0.055x | -91% | 100% | 81 |
-| 23 | 西宫API | xigong.cloud | 0.057x | -91% | 99% | 99 |
-| 24 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
-| 25 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 176 |
-| 26 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 168 |
-| 27 | 夜总会 | api.yezonghui.org | 0.06x | -90% | 100% | 164 |
+| 18 | 杂鱼API中转 | api.zayuapi.com | 0.05x | -92% | 100% | 100 |
+| 19 | 421 | token.54421666.xyz | 0.05x | -92% | 100% | 66 |
+| 20 | 方长 | aikey.top | 0.05x | -92% | 100% | 62 |
+| 21 | 西宫API | xigong.cloud | 0.05x | -92% | 100% | 99 |
+| 22 | 摆烂中转站 | api.bailan.store | 0.05x | -92% | 98% | 41 |
+| 23 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1353 |
+| 24 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 91% | 181 |
+| 25 | Aicca | ai.aicca.cc | 0.06x | -90% | 100% | 53 |
+| 26 | 河图 | api.hetune.top | 0.06x | -90% | 100% | 180 |
+| 27 | BearLab AI | bearlab.space | 0.06x | -90% | 100% | 171 |
 
 完整榜单：[https://tokenprice.cc/relay/glm](https://tokenprice.cc/relay/glm)
 

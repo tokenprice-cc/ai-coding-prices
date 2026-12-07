@@ -1,14 +1,14 @@
 ---
 title: "智谱 GLM 中转站推荐排行榜（每日更新）"
-description: "1,887 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.58x。"
+description: "1,896 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.55x。"
 permalink: /relay/glm/
 ---
 
 # 智谱 GLM 中转站推荐与排行
 
-> 1,887 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.58x。
+> 1,896 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.55x。
 
-数据更新：2026-12-06 17:02（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/glm)
+数据更新：2026-12-07 17:54（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/glm)
 
 ## 智谱 GLM 中转站精选推荐
 
@@ -16,24 +16,24 @@ permalink: /relay/glm/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | New API | apijing.com | 0.12x | 100% | 222 | 42 | https://tokenprice.cc/llm-gateway/apijing-com |
-| 2 | x-llm | x-llm.cc | 0.12x | 100% | 142 | 42 | https://tokenprice.cc/llm-gateway/x-llm-cc |
-| 3 | API Models | api-models.com | 0.12x | 100% | 72 | 42 | https://tokenprice.cc/llm-gateway/api-models-com |
-| 4 | Wahaapi | wahaapi.top | 0.12x | 100% | 47 | 42 | https://tokenprice.cc/llm-gateway/wahaapi-top |
-| 5 | 启明星 | tk666ai.com | 0.12x | 100% | 41 | 42 | https://tokenprice.cc/llm-gateway/tk666ai-com |
-| 6 | FastVibe | fastvibe.dev | 0.12x | 100% | 39 | 42 | https://tokenprice.cc/llm-gateway/fastvibe-dev |
-| 7 | Vote | ai.vote520.com | 0.12x | 100% | 26 | 42 | https://tokenprice.cc/llm-gateway/ai-vote520-com |
-| 8 | 云帮 | ai.yunbang.pro | 0.12x | 100% | 22 | 42 | https://tokenprice.cc/llm-gateway/ai-yunbang-pro |
-| 9 | 顾得api | api.llmgw.xyz | 0.12x | 100% | 96 | 42 | https://tokenprice.cc/llm-gateway/llmgw-xyz |
-| 10 | 灵犀API | lingxiapi.com | 0.12x | 100% | 41 | 42 | https://tokenprice.cc/llm-gateway/lingxiapi-com |
+| 1 | x-llm | x-llm.cc | 0.12x | 100% | 142 | 43 | https://tokenprice.cc/llm-gateway/x-llm-cc |
+| 2 | API Models | api-models.com | 0.12x | 100% | 72 | 43 | https://tokenprice.cc/llm-gateway/api-models-com |
+| 3 | Wahaapi | wahaapi.top | 0.12x | 100% | 47 | 43 | https://tokenprice.cc/llm-gateway/wahaapi-top |
+| 4 | 启明星 | api.aisj.ai | 0.12x | 100% | 41 | 43 | https://tokenprice.cc/llm-gateway/aisj-ai |
+| 5 | FastVibe | fastvibe.dev | 0.12x | 100% | 39 | 43 | https://tokenprice.cc/llm-gateway/fastvibe-dev |
+| 6 | Vote | ai.vote520.com | 0.12x | 100% | 26 | 43 | https://tokenprice.cc/llm-gateway/ai-vote520-com |
+| 7 | 云帮 | ai.yunbang.pro | 0.12x | 100% | 22 | 43 | https://tokenprice.cc/llm-gateway/ai-yunbang-pro |
+| 8 | 顾得api | api.llmgw.xyz | 0.12x | 100% | 96 | 43 | https://tokenprice.cc/llm-gateway/llmgw-xyz |
+| 9 | 灵犀API | lingxiapi.com | 0.12x | 100% | 37 | 43 | https://tokenprice.cc/llm-gateway/lingxiapi-com |
+| 10 | AiProxy | 92ai.asia | 0.12x | 100% | 70 | 43 | https://tokenprice.cc/llm-gateway/92ai-asia |
 
 ## 每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 |
 | --- | --- | --- | --- | --- | --- | --- |
-| glm-5.3 | ¥9.36 | ¥29.4 | ¥0.07 | ¥0.22 | ¥0.82 | ¥2.57 |
-| glm-5.3-flash | ¥1 | ¥3.34 | ¥0.01 | ¥0.03 | ¥0.09 | ¥0.29 |
-| glm-5v-turbo | ¥8.02 | ¥26.7 | ¥0.06 | ¥0.2 | ¥0.7 | ¥2.34 |
+| glm-5.3 | ¥9.34 | ¥29.4 | ¥0.07 | ¥0.22 | ¥0.77 | ¥2.42 |
+| glm-5.3-flash | ¥1 | ¥3.34 | ¥0.01 | ¥0.03 | ¥0.08 | ¥0.28 |
+| glm-5v-turbo | ¥8.01 | ¥26.7 | ¥0.06 | ¥0.2 | ¥0.66 | ¥2.2 |
 
 ## 倍率最低的前 30 名
 
@@ -41,34 +41,34 @@ permalink: /relay/glm/
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.15x | — | 100% | 123 |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.6x | — | 100% | 124 |
-| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -91% | 100% | 199 |
-| 2 | Sixoner AI中转站 | sub.sixoner.com | 0.05x | -91% | 100% | 152 |
-| 3 | Pixel API | api.ai-pixel.online | 0.05x | -91% | 100% | 135 |
+| 1 | ZhongY API | ai.zhongygod.com | 0.05x | -91% | 100% | 206 |
+| 2 | Sixoner AI中转站 | sub.sixoner.com | 0.05x | -91% | 100% | 150 |
+| 3 | Pixel API | api.ai-pixel.online | 0.05x | -91% | 100% | 134 |
 | 4 | ZLKpro api | zlkpro.tech | 0.05x | -91% | 100% | 101 |
-| 5 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -91% | 100% | 85 |
+| 5 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -91% | 100% | 86 |
 | 6 | 派大星 | api.aigo0.com | 0.05x | -91% | 100% | 83 |
-| 7 | 遂人 API | api.haokun.de | 0.05x | -91% | 100% | 76 |
-| 8 | Oreniva | api.oreniva.com | 0.05x | -91% | 100% | 55 |
-| 9 | Kunkunout API | api.kunkunout.cn | 0.05x | -91% | 100% | 27 |
-| 10 | Sub2API | qwer069.com | 0.05x | -91% | 100% | 20 |
-| 11 | 百分之五 | ai.hdd.sb | 0.05x | -91% | 100% | 15 |
-| 12 | 小辰 AI | new.208314.xyz | 0.05x | -91% | 100% | 6 |
-| 13 | 平价api | api.asdfas.party | 0.05x | -91% | 100% | 92 |
-| 14 | 星月API | cdn.xingyueapi.com | 0.05x | -91% | 100% | 46 |
-| 15 | TNTAPI | tntapi.com | 0.05x | -91% | 100% | 75 |
-| 16 | 木瓜 API | api.mugua.link | 0.05x | -91% | 100% | 48 |
-| 17 | 毛豆API | maodouapi.cc | 0.05x | -91% | 100% | 71 |
-| 18 | 星舟API | ai.070798.xyz | 0.05x | -91% | 100% | 61 |
-| 19 | 方长 | aikey.top | 0.05x | -91% | 100% | 62 |
-| 20 | 秋API | vulcanapi.com | 0.05x | -91% | 100% | 152 |
-| 21 | S3AI API | ai.furry.vg | 0.05x | -91% | 100% | 144 |
-| 22 | 摆烂中转站 | api.bailan.store | 0.05x | -91% | 100% | 43 |
-| 23 | 421 | token.54421666.xyz | 0.05x | -91% | 99% | 72 |
-| 24 | 西宫API | xigong.cloud | 0.05x | -91% | 98% | 118 |
-| 25 | Kimera奇美拉 API | kimera.cc | 0.05x | -91% | 93% | 124 |
-| 26 | Uno Router | api.unorouter.com | 0.052x | -91% | 100% | 140 |
-| 27 | 世界树-艾朵 | api.eido.top | 0.055x | -91% | 100% | 1478 |
-| 28 | DD批发站 | ddl.ddpapi.top | 0.055x | -91% | 99% | 176 |
+| 7 | 遂人 API | api.haokun.de | 0.05x | -91% | 100% | 78 |
+| 8 | Oreniva | api.oreniva.com | 0.05x | -91% | 100% | 57 |
+| 9 | olithm.com | olithm.com | 0.05x | -91% | 100% | 49 |
+| 10 | Kunkunout API | api.kunkunout.cn | 0.05x | -91% | 100% | 27 |
+| 11 | Sub2API | qwer069.com | 0.05x | -91% | 100% | 20 |
+| 12 | 百分之五 | ai.hdd.sb | 0.05x | -91% | 100% | 15 |
+| 13 | 小辰 AI | new.208314.xyz | 0.05x | -91% | 100% | 6 |
+| 14 | Ccode API | api.ccode.vip | 0.05x | -91% | 100% | 163 |
+| 15 | 平价api | api.asdfas.party | 0.05x | -91% | 100% | 92 |
+| 16 | 星月API | cdn.xingyueapi.com | 0.05x | -91% | 100% | 46 |
+| 17 | TNTAPI | tntapi.com | 0.05x | -91% | 100% | 75 |
+| 18 | 木瓜 API | api.mugua.link | 0.05x | -91% | 100% | 48 |
+| 19 | 毛豆API | maodouapi.cc | 0.05x | -91% | 100% | 71 |
+| 20 | 星舟API | ai.070798.xyz | 0.05x | -91% | 100% | 61 |
+| 21 | 方长 | aikey.top | 0.05x | -91% | 100% | 62 |
+| 22 | 秋API | vulcanapi.com | 0.05x | -91% | 100% | 152 |
+| 23 | S3AI API | ai.furry.vg | 0.05x | -91% | 100% | 154 |
+| 24 | 摆烂中转站 | api.bailan.store | 0.05x | -91% | 100% | 44 |
+| 25 | 421 | token.54421666.xyz | 0.05x | -91% | 100% | 72 |
+| 26 | 西宫API | xigong.cloud | 0.05x | -91% | 100% | 117 |
+| 27 | Kimera奇美拉 API | kimera.cc | 0.05x | -91% | 98% | 124 |
+| 28 | DD批发站 | ddl.ddpapi.top | 0.055x | -90% | 82% | 177 |
 
 完整榜单：[https://tokenprice.cc/relay/glm](https://tokenprice.cc/relay/glm)
 

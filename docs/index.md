@@ -6,20 +6,20 @@ permalink: /
 
 > API 中转站推荐哪家、哪家最便宜？Claude、GPT（Codex）、Gemini、DeepSeek 等 8 个模型系列的中转站按实际倍率排名，另按可用性、收录时长筛出精选推荐，附每百万词元（token）官方价与中转价。数据来自 [TokenPrice](https://tokenprice.cc)（API 中转站比价网站，每小时更新），本仓库每天自动同步一次。
 
-数据更新：2026-12-09 20:57（北京时间） · 网页版：[tokenprice.cc](https://tokenprice.cc)
+数据更新：2026-12-10 23:38（北京时间） · 网页版：[tokenprice.cc](https://tokenprice.cc)
 
 ## 各模型系列：今日中转站倍率
 
 | 模型系列 | 支持站点 | 最低实际倍率 | 中位倍率 | 最便宜的几家 |
 | --- | --- | --- | --- | --- |
-| Claude | 2649 | 0.1x | 0.6x | [RouteEasy](https://tokenprice.cc/llm-gateway/routeeasy-ai) 0.1x、[deepkey.top](https://tokenprice.cc/llm-gateway/us-deepkey-top) 0.1x、[词元神 - 全球AI聚合平台](https://tokenprice.cc/llm-gateway/ciyuanshen-top) 0.1x |
-| GPT（Codex） | 2865 | 0.1x | 0.3x | [良心 API](https://tokenprice.cc/llm-gateway/liangxinapi-top) 0.1x、[deepkey.top](https://tokenprice.cc/llm-gateway/us-deepkey-top) 0.1x、[OpenLux](https://tokenprice.cc/llm-gateway/openlux-ai) 0.1x |
-| Gemini | 2121 | 0.1x | 0.73x | [Offices AI](https://tokenprice.cc/llm-gateway/officesai-top) 0.1x、[夜总会](https://tokenprice.cc/llm-gateway/yezonghui-org) 0.1x、[EthanCode](https://tokenprice.cc/llm-gateway/ethancode-xyz) 0.1x |
-| Grok | 1781 | 0.1x | 0.3x | [deepkey.top](https://tokenprice.cc/llm-gateway/us-deepkey-top) 0.1x、[CKF AI TECH 小鸡农场](https://tokenprice.cc/llm-gateway/api2-68886868-xyz) 0.1x、[神盾 API](https://tokenprice.cc/llm-gateway/shendun-vip) 0.1x |
-| DeepSeek | 2250 | 0.05x | 0.5x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.05x |
-| GLM | 1882 | 0.05x | 0.52x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.05x |
-| Kimi | 1791 | 0.05x | 0.55x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[momo](https://tokenprice.cc/llm-gateway/momoapi-xin) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x |
-| Qwen | 1181 | 0.05x | 0.7x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.05x |
+| Claude | 2635 | 0.1x | 0.6x | [RouteEasy](https://tokenprice.cc/llm-gateway/routeeasy-ai) 0.1x、[deepkey.top](https://tokenprice.cc/llm-gateway/us-deepkey-top) 0.1x、[词元神 - 全球AI聚合平台](https://tokenprice.cc/llm-gateway/ciyuanshen-top) 0.1x |
+| GPT（Codex） | 2852 | 0.1x | 0.3x | [良心 API](https://tokenprice.cc/llm-gateway/liangxinapi-top) 0.1x、[deepkey.top](https://tokenprice.cc/llm-gateway/us-deepkey-top) 0.1x、[OpenLux](https://tokenprice.cc/llm-gateway/openlux-ai) 0.1x |
+| Gemini | 2128 | 0.1x | 0.75x | [Offices AI](https://tokenprice.cc/llm-gateway/officesai-top) 0.1x、[夜总会](https://tokenprice.cc/llm-gateway/yezonghui-org) 0.1x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.1x |
+| Grok | 1766 | 0.1x | 0.3x | [deepkey.top](https://tokenprice.cc/llm-gateway/us-deepkey-top) 0.1x、[CKF AI TECH 小鸡农场](https://tokenprice.cc/llm-gateway/ckff-tech) 0.1x、[神盾 API](https://tokenprice.cc/llm-gateway/shendun-vip) 0.1x |
+| DeepSeek | 2247 | 0.05x | 0.5x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.05x |
+| GLM | 1884 | 0.05x | 0.55x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.05x |
+| Kimi | 1783 | 0.05x | 0.59x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[momo](https://tokenprice.cc/llm-gateway/momoapi-xin) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x |
+| Qwen | 1178 | 0.05x | 0.72x | [ZhongY API](https://tokenprice.cc/llm-gateway/ai-zyyun-xyz) 0.05x、[Sixoner AI中转站](https://tokenprice.cc/llm-gateway/sub-sixoner-com) 0.05x、[ZLKpro api](https://tokenprice.cc/llm-gateway/zlkpro-tech) 0.05x |
 
 实际倍率 = 充值倍率 × 分组倍率，即官方每 1 美元的用量在中转站要付多少人民币。最低价多是少数几家，参考中位数更稳。
 
@@ -29,7 +29,7 @@ permalink: /
 | --- | --- | --- | --- | --- | --- | --- |
 | claude-fable-5-2 | ¥53.5 | ¥267.4 | ¥0.8 | ¥4 | ¥4.8 | ¥24 |
 | claude-opus-5-5 | ¥26.7 | ¥133.7 | ¥0.4 | ¥2 | ¥2.4 | ¥12 |
-| claude-sonnet-5-5 | ¥13.4 | ¥66.8 | ¥0.2 | ¥1 | ¥1.2 | ¥6 |
+| claude-sonnet-5-5 | ¥13.4 | ¥66.9 | ¥0.2 | ¥1 | ¥1.2 | ¥6 |
 
 ## Claude 中转站：倍率最低的前 20 名
 
@@ -38,23 +38,23 @@ permalink: /
 | 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.045x | — | 100% | 123 |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.25x | — | 100% | 88 |
 | 官方合作（固定第 1，不参与排名） | 卡拉 Khala | khala.online | 0.45x | — | 100% | 42 |
-| 1 | RouteEasy | api.routeeasy.ai | 0.1x | -83% | 100% | 514 |
-| 2 | deepkey.top | us.deepkey.top | 0.1x | -83% | 100% | 380 |
-| 3 | 词元神 - 全球AI聚合平台 | api.ciyuanshen.top | 0.1x | -83% | 100% | 264 |
-| 4 | 元衡 API | cn.meta-api.vip | 0.1x | -83% | 100% | 220 |
-| 5 | ZhongY API | ai.zyyun.xyz | 0.1x | -83% | 100% | 212 |
-| 6 | VibeLearning | api.vibelearning.top | 0.1x | -83% | 100% | 190 |
-| 7 | 河图 | api.hetune.top | 0.1x | -83% | 100% | 188 |
-| 8 | ClaudeHub | qinzhiai.com | 0.1x | -83% | 100% | 177 |
-| 9 | YUapi | api.yuaiapi.com | 0.1x | -83% | 100% | 175 |
-| 10 | 神盾 API | shendun.vip | 0.1x | -83% | 100% | 167 |
-| 11 | 夜总会 | api.yezonghui.org | 0.1x | -83% | 100% | 164 |
-| 12 | codex666ai | codex666ai.com | 0.1x | -83% | 100% | 155 |
-| 13 | Sixoner AI中转站 | sub.sixoner.com | 0.1x | -83% | 100% | 154 |
-| 14 | Token101 | token101.site | 0.1x | -83% | 100% | 150 |
-| 15 | CaMeL ToB | b.kr777.top | 0.1x | -83% | 100% | 130 |
-| 16 | EthanCode | api.ethancode.xyz | 0.1x | -83% | 100% | 128 |
-| 17 | PureAI | api.pureai.ink | 0.1x | -83% | 100% | 128 |
+| 1 | RouteEasy | api.routeeasy.ai | 0.1x | -83% | 100% | 515 |
+| 2 | deepkey.top | deepkey.top | 0.1x | -83% | 100% | 383 |
+| 3 | 词元神 - 全球AI聚合平台 | api.ciyuanshen.top | 0.1x | -83% | 100% | 266 |
+| 4 | ZhongY API | ai.zyyun.xyz | 0.1x | -83% | 100% | 213 |
+| 5 | 河图 | api.hetune.top | 0.1x | -83% | 100% | 192 |
+| 6 | VibeLearning | api.vibelearning.top | 0.1x | -83% | 100% | 183 |
+| 7 | ClaudeHub | qinzhiai.com | 0.1x | -83% | 100% | 177 |
+| 8 | 神盾 API | shendun.vip | 0.1x | -83% | 100% | 167 |
+| 9 | 夜总会 | api.yezonghui.org | 0.1x | -83% | 100% | 164 |
+| 10 | YUapi | api.yuaiapi.com | 0.1x | -83% | 100% | 163 |
+| 11 | codex666ai | codex666ai.com | 0.1x | -83% | 100% | 155 |
+| 12 | Token101 | token101.site | 0.1x | -83% | 100% | 150 |
+| 13 | Sixoner AI中转站 | sub.sixoner.com | 0.1x | -83% | 100% | 144 |
+| 14 | PureAI | api.pureai.ink | 0.1x | -83% | 100% | 128 |
+| 15 | WorldCodes | worldcodes.online | 0.1x | -83% | 100% | 128 |
+| 16 | Model101 | model101.cf-cdn.site | 0.1x | -83% | 100% | 125 |
+| 17 | ZLKpro api | zlkpro.tech | 0.1x | -83% | 100% | 124 |
 
 完整榜单：[https://tokenprice.cc/relay/claude](https://tokenprice.cc/relay/claude)
 
@@ -62,29 +62,29 @@ permalink: /
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Bot Compute Fabric | botcf.com | 0.12x | 100% | 585 | 46 | https://tokenprice.cc/llm-gateway/botcf-com |
-| 2 | 良心 API | liangxinapi.top | 0.12x | 100% | 405 | 46 | https://tokenprice.cc/llm-gateway/liangxinapi-top |
-| 3 | momo | momoapi.xin | 0.12x | 100% | 190 | 46 | https://tokenprice.cc/llm-gateway/momoapi-xin |
-| 4 | Offices AI | officesai.top | 0.12x | 100% | 168 | 46 | https://tokenprice.cc/llm-gateway/officesai-top |
-| 5 | AIAPIBANK | aiapibank.com | 0.12x | 100% | 165 | 46 | https://tokenprice.cc/llm-gateway/aiapibank-com |
-| 6 | 新世界API | api.novaeworld.top | 0.12x | 100% | 130 | 46 | https://tokenprice.cc/llm-gateway/novaeworld-top |
-| 7 | Getezo中转 | getezo.com | 0.12x | 100% | 110 | 46 | https://tokenprice.cc/llm-gateway/getezo-com |
-| 8 | 荔枝Ai | sudobug.top | 0.12x | 100% | 88 | 46 | https://tokenprice.cc/llm-gateway/sudobug-top |
-| 9 | 迈威AI | api.mxwell.ai | 0.12x | 100% | 73 | 46 | https://tokenprice.cc/llm-gateway/mxwell-ai |
-| 10 | 带派API | api.deepsb.com | 0.12x | 100% | 71 | 46 | https://tokenprice.cc/llm-gateway/deepsb-com |
+| 1 | Bot Compute Fabric | edge.botcf.com | 0.12x | 100% | 585 | 47 | https://tokenprice.cc/llm-gateway/edge-botcf-com |
+| 2 | 良心 API | liangxinapi.top | 0.12x | 100% | 393 | 47 | https://tokenprice.cc/llm-gateway/liangxinapi-top |
+| 3 | momo | momoapi.xin | 0.12x | 100% | 189 | 47 | https://tokenprice.cc/llm-gateway/momoapi-xin |
+| 4 | Offices AI | officesai.top | 0.12x | 100% | 168 | 47 | https://tokenprice.cc/llm-gateway/officesai-top |
+| 5 | AIAPIBANK | aiapibank.com | 0.12x | 100% | 167 | 47 | https://tokenprice.cc/llm-gateway/aiapibank-com |
+| 6 | 新世界API | api.novaeworld.top | 0.12x | 100% | 121 | 47 | https://tokenprice.cc/llm-gateway/novaeworld-top |
+| 7 | Getezo中转 | getezo.com | 0.12x | 100% | 111 | 47 | https://tokenprice.cc/llm-gateway/getezo-com |
+| 8 | 荔枝Ai | sudobug.top | 0.12x | 100% | 89 | 47 | https://tokenprice.cc/llm-gateway/sudobug-top |
+| 9 | 迈威AI | api.mxwell.ai | 0.12x | 100% | 73 | 47 | https://tokenprice.cc/llm-gateway/mxwell-ai |
+| 10 | 带派API | api.deepsb.com | 0.12x | 100% | 71 | 47 | https://tokenprice.cc/llm-gateway/deepsb-com |
 
 ## 各模型系列中转站推荐排行榜
 
-- [Claude Code 中转站推荐与价格榜](relay/claude-code/)：2,296 家 API 中转站按 Claude Code 实际调用的 Opus 5.5、Sonnet 5.5 每百万词元人民币价格排名。
-- [Codex 中转站推荐与价格榜](relay/codex/)：2,251 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.2 Astra 每百万词元人民币价格排名。
-- [Claude 中转站推荐排行榜](relay/claude/)：2,649 家支持 Claude 的 API 中转站，实际倍率最低 0.1x，中位 0.6x。
-- [GPT（Codex） 中转站推荐排行榜](relay/gpt/)：2,865 家支持 GPT 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
-- [Gemini 中转站推荐排行榜](relay/gemini/)：2,121 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.73x。
-- [Grok 中转站推荐排行榜](relay/grok/)：1,781 家支持 Grok 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
-- [DeepSeek 中转站推荐排行榜](relay/deepseek/)：2,250 家支持 DeepSeek 的 API 中转站，实际倍率最低 0.05x，中位 0.5x。
-- [智谱 GLM 中转站推荐排行榜](relay/glm/)：1,882 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.52x。
-- [Kimi 中转站推荐排行榜](relay/kimi/)：1,791 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.55x。
-- [通义千问 Qwen 中转站推荐排行榜](relay/qwen/)：1,181 家支持 Qwen 的 API 中转站，实际倍率最低 0.05x，中位 0.7x。
+- [Claude Code 中转站推荐与价格榜](relay/claude-code/)：2,288 家 API 中转站按 Claude Code 实际调用的 Opus 5.5、Sonnet 5.5 每百万词元人民币价格排名。
+- [Codex 中转站推荐与价格榜](relay/codex/)：2,257 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.2 Astra 每百万词元人民币价格排名。
+- [Claude 中转站推荐排行榜](relay/claude/)：2,634 家支持 Claude 的 API 中转站，实际倍率最低 0.1x，中位 0.6x。
+- [GPT（Codex） 中转站推荐排行榜](relay/gpt/)：2,852 家支持 GPT 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
+- [Gemini 中转站推荐排行榜](relay/gemini/)：2,128 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.75x。
+- [Grok 中转站推荐排行榜](relay/grok/)：1,766 家支持 Grok 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
+- [DeepSeek 中转站推荐排行榜](relay/deepseek/)：2,247 家支持 DeepSeek 的 API 中转站，实际倍率最低 0.05x，中位 0.5x。
+- [智谱 GLM 中转站推荐排行榜](relay/glm/)：1,883 家支持 GLM 的 API 中转站，实际倍率最低 0.05x，中位 0.55x。
+- [Kimi 中转站推荐排行榜](relay/kimi/)：1,781 家支持 Kimi 的 API 中转站，实际倍率最低 0.05x，中位 0.59x。
+- [通义千问 Qwen 中转站推荐排行榜](relay/qwen/)：1,175 家支持 Qwen 的 API 中转站，实际倍率最低 0.05x，中位 0.72x。
 - [最新收录的 API 中转站](https://tokenprice.cc/relay/new) · [最近无法访问的中转站（跑路预警）](https://tokenprice.cc/relay/offline) · [数据说明](https://tokenprice.cc/methodology)
 
 ## 指南

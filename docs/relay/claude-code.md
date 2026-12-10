@@ -1,38 +1,38 @@
 ---
 title: "Claude Code 中转站推荐（每日更新）"
-description: "2,296 家 API 中转站按 Claude Code 实际调用的 Opus 5.5、Sonnet 5.5 每百万词元人民币价格排名。"
+description: "2,288 家 API 中转站按 Claude Code 实际调用的 Opus 5.5、Sonnet 5.5 每百万词元人民币价格排名。"
 permalink: /relay/claude-code/
 ---
 
 # Claude Code 中转站推荐与价格榜
 
-> 2,296 家 API 中转站按 Claude Code 实际调用的 Opus 5.5、Sonnet 5.5 每百万词元人民币价格排名。
+> 2,288 家 API 中转站按 Claude Code 实际调用的 Opus 5.5、Sonnet 5.5 每百万词元人民币价格排名。
 
-数据更新：2026-12-09 21:07（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/claude-code)
+数据更新：2026-12-10 23:39（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/claude-code)
 
 ## Claude Code 常用模型每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 官方缓存读取 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 | 有报价的站点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Opus 5.5 | ¥26.7 | ¥133.7 | ¥1.34 | ¥0.6 | ¥2.5 | ¥2.64 | ¥13.2 | 2296 |
-| Sonnet 5.5 | ¥13.4 | ¥66.8 | ¥0.668 | ¥0.2 | ¥1 | ¥1.46 | ¥7.3 | 2165 |
-| Haiku 5.5 | ¥0.668 | ¥3.34 | ¥0.067 | ¥0.018 | ¥0.09 | ¥0.1 | ¥0.5 | 1761 |
-| Fable 5.2 | ¥53.5 | ¥267.4 | ¥1.34 | ¥1.92 | ¥9.6 | ¥9.6 | ¥48 | 1789 |
+| Opus 5.5 | ¥26.7 | ¥133.7 | ¥1.34 | ¥0.6 | ¥2.5 | ¥2.8 | ¥14 | 2288 |
+| Sonnet 5.5 | ¥13.4 | ¥66.9 | ¥0.669 | ¥0.2 | ¥1 | ¥1.46 | ¥7.3 | 2157 |
+| Haiku 5.5 | ¥0.669 | ¥3.34 | ¥0.067 | ¥0.015 | ¥0.075 | ¥0.1 | ¥0.5 | 1763 |
+| Fable 5.2 | ¥53.5 | ¥267.4 | ¥1.34 | ¥1.92 | ¥9.6 | ¥9.6 | ¥48 | 1794 |
 
 ## Claude Code 中转站精选推荐
 
 | # | 站点 | 网址 | Opus 5.5 输入 | Opus 5.5 输出 | 缓存读取 | 可用性 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | ZLKpro api | zlkpro.tech | ¥0.6 | ¥2.5 | ¥0.1 | 100% | 46 | https://tokenprice.cc/llm-gateway/zlkpro-tech |
-| 2 | Oba ai | api.oba.net | ¥0.6 | ¥2.5 | — | 100% | 46 | https://tokenprice.cc/llm-gateway/oba-net |
-| 3 | 77code | doce.77code.fun | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/doce-77code-fun |
-| 4 | AIAPIBANK | aiapibank.com | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/aiapibank-com |
-| 5 | API Models | api-models.com | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/api-models-com |
-| 6 | claw-d.cc | claw-d.cc | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/claw-d-cc |
-| 7 | Good API | api.goodapi.click | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/goodapi-click |
-| 8 | Hi-Code | hi-code.cc | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/hi-code-cc |
-| 9 | Moniker | aimoniker.top | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/aimoniker-top |
-| 10 | MX-AI | mxzzz.xyz | ¥0.6 | ¥3 | ¥0.03 | 100% | 46 | https://tokenprice.cc/llm-gateway/mxzzz-xyz |
+| 1 | ZLKpro api | zlkpro.tech | ¥0.6 | ¥2.5 | ¥0.1 | 100% | 47 | https://tokenprice.cc/llm-gateway/zlkpro-tech |
+| 2 | Oba ai | api.oba.net | ¥0.6 | ¥2.5 | — | 100% | 47 | https://tokenprice.cc/llm-gateway/oba-net |
+| 3 | 77code | doce.77code.fun | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/doce-77code-fun |
+| 4 | AIAPIBANK | aiapibank.com | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/aiapibank-com |
+| 5 | API Models | api-models.com | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/api-models-com |
+| 6 | claw-d.cc | claw-d.cc | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/claw-d-cc |
+| 7 | Good API | api.goodapi.click | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/goodapi-click |
+| 8 | Hi-Code | hi-code.cc | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/hi-code-cc |
+| 9 | Moniker | aimoniker.top | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/aimoniker-top |
+| 10 | MX-AI | mxzzz.xyz | ¥0.6 | ¥3 | ¥0.03 | 100% | 47 | https://tokenprice.cc/llm-gateway/mxzzz-xyz |
 
 ## 价格最低的前 30 名
 
@@ -64,10 +64,10 @@ permalink: /relay/claude-code/
 | 21 | Token 88 | t8api.com | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
 | 22 | YusFlow | ai.yusflow.com | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥1.1 | ¥5.5 | 100% |
 | 23 | ZhongY API | ai.zyyun.xyz | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.2 | ¥1 | 100% |
-| 24 | 佛爷API | 988665.xyz | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
-| 25 | 加Q群753915287领测试额度 | nameyn.shop | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
-| 26 | 可达鸭鸭 API | ai.kdysite.cloud | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
-| 27 | 哈利恩API总站 | halion.asia | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
+| 24 | 加Q群753915287领测试额度 | nameyn.shop | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
+| 25 | 可达鸭鸭 API | ai.kdysite.cloud | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
+| 26 | 哈利恩API总站 | halion.asia | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
+| 27 | 哈吉米 API | api.hajimi.men | ¥0.6 | ¥3 | 0.15x | ¥0.03 | ¥0.3 | ¥1.5 | 100% |
 
 完整榜单：[https://tokenprice.cc/relay/claude-code](https://tokenprice.cc/relay/claude-code)
 

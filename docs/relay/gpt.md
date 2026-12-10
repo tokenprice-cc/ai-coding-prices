@@ -1,14 +1,14 @@
 ---
 title: "GPT（Codex） 中转站推荐排行榜（每日更新）"
-description: "2,865 家支持 GPT 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。"
+description: "2,852 家支持 GPT 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。"
 permalink: /relay/gpt/
 ---
 
 # GPT（Codex） 中转站推荐与排行
 
-> 2,865 家支持 GPT 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
+> 2,852 家支持 GPT 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
 
-数据更新：2026-12-09 20:57（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/gpt)
+数据更新：2026-12-10 22:58（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/gpt)
 
 ## GPT（Codex） 中转站精选推荐
 
@@ -16,24 +16,24 @@ permalink: /relay/gpt/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 良心 API | liangxinapi.top | 0.1x | 100% | 405 | 46 | https://tokenprice.cc/llm-gateway/liangxinapi-top |
-| 2 | deepkey.top | us.deepkey.top | 0.1x | 100% | 380 | 46 | https://tokenprice.cc/llm-gateway/us-deepkey-top |
-| 3 | OpenLux | api.openlux.ai | 0.1x | 100% | 286 | 46 | https://tokenprice.cc/llm-gateway/openlux-ai |
-| 4 | 深流 API | api.deepflowapi.com | 0.1x | 100% | 286 | 46 | https://tokenprice.cc/llm-gateway/deepflowapi-com |
-| 5 | ZhongY API | ai.zyyun.xyz | 0.1x | 100% | 212 | 46 | https://tokenprice.cc/llm-gateway/ai-zyyun-xyz |
-| 6 | 汪汪の中转站 | api.hyhawang.com | 0.1x | 100% | 175 | 46 | https://tokenprice.cc/llm-gateway/hyhawang-com |
-| 7 | Whale API | api.open.xiaojingai.com | 0.1x | 100% | 164 | 46 | https://tokenprice.cc/llm-gateway/open-xiaojingai-com |
-| 8 | x-llm | x-llm.cc | 0.1x | 100% | 144 | 46 | https://tokenprice.cc/llm-gateway/x-llm-cc |
-| 9 | AI-ONE | ai-one.vip | 0.1x | 100% | 129 | 46 | https://tokenprice.cc/llm-gateway/ai-one-vip |
-| 10 | EthanCode | api.ethancode.xyz | 0.1x | 100% | 128 | 46 | https://tokenprice.cc/llm-gateway/ethancode-xyz |
+| 1 | 良心 API | liangxinapi.top | 0.1x | 100% | 393 | 47 | https://tokenprice.cc/llm-gateway/liangxinapi-top |
+| 2 | deepkey.top | deepkey.top | 0.1x | 100% | 383 | 47 | https://tokenprice.cc/llm-gateway/deepkey-top |
+| 3 | OpenLux | api.openlux.ai | 0.1x | 100% | 284 | 47 | https://tokenprice.cc/llm-gateway/openlux-ai |
+| 4 | 深流 API | api.deepflowapi.com | 0.1x | 100% | 284 | 47 | https://tokenprice.cc/llm-gateway/deepflowapi-com |
+| 5 | 汪汪の中转站 | api.hyhawang.com | 0.1x | 100% | 221 | 47 | https://tokenprice.cc/llm-gateway/hyhawang-com |
+| 6 | ZhongY API | ai.zyyun.xyz | 0.1x | 100% | 213 | 47 | https://tokenprice.cc/llm-gateway/ai-zyyun-xyz |
+| 7 | Whale API | api.open.xiaojingai.com | 0.1x | 100% | 162 | 47 | https://tokenprice.cc/llm-gateway/open-xiaojingai-com |
+| 8 | EthanCode | api.ethancode.xyz | 0.1x | 100% | 130 | 47 | https://tokenprice.cc/llm-gateway/ethancode-xyz |
+| 9 | ZLKpro api | zlkpro.tech | 0.1x | 100% | 124 | 47 | https://tokenprice.cc/llm-gateway/zlkpro-tech |
+| 10 | x-llm | x-llm.cc | 0.1x | 100% | 123 | 47 | https://tokenprice.cc/llm-gateway/x-llm-cc |
 
 ## 每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 |
 | --- | --- | --- | --- | --- | --- | --- |
-| gpt-6.2-sol | ¥13.4 | ¥66.8 | ¥0.2 | ¥1 | ¥0.6 | ¥3 |
+| gpt-6.2-sol | ¥13.4 | ¥66.9 | ¥0.2 | ¥1 | ¥0.6 | ¥3 |
 | gpt-6.2-astra | ¥53.5 | ¥267.4 | ¥0.8 | ¥4 | ¥2.4 | ¥12 |
-| gpt-6.1-terra | ¥6.68 | ¥33.4 | ¥0.1 | ¥0.5 | ¥0.3 | ¥1.5 |
+| gpt-6.1-terra | ¥6.69 | ¥33.4 | ¥0.1 | ¥0.5 | ¥0.3 | ¥1.5 |
 
 ## 倍率最低的前 30 名
 
@@ -42,33 +42,33 @@ permalink: /relay/gpt/
 | 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.035x | — | 100% | 123 |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.1x | — | 100% | 88 |
 | 官方合作（固定第 1，不参与排名） | 卡拉 Khala | khala.online | 0.08x | — | 100% | 42 |
-| 1 | 良心 API | liangxinapi.top | 0.1x | -67% | 100% | 405 |
-| 2 | deepkey.top | us.deepkey.top | 0.1x | -67% | 100% | 380 |
-| 3 | OpenLux | api.openlux.ai | 0.1x | -67% | 100% | 286 |
-| 4 | 深流 API | api.deepflowapi.com | 0.1x | -67% | 100% | 286 |
-| 5 | ZhongY API | ai.zyyun.xyz | 0.1x | -67% | 100% | 212 |
-| 6 | 汪汪の中转站 | api.hyhawang.com | 0.1x | -67% | 100% | 175 |
-| 7 | Whale API | api.open.xiaojingai.com | 0.1x | -67% | 100% | 164 |
-| 8 | x-llm | x-llm.cc | 0.1x | -67% | 100% | 144 |
-| 9 | 极刻 · ZeekAI | api.zeekai.cc | 0.1x | -67% | 100% | 142 |
-| 10 | AI-ONE | ai-one.vip | 0.1x | -67% | 100% | 129 |
-| 11 | EthanCode | api.ethancode.xyz | 0.1x | -67% | 100% | 128 |
-| 12 | ZLKpro api | zlkpro.tech | 0.1x | -67% | 100% | 126 |
-| 13 | JBB 金贝贝 | fc-bdu.pages.dev | 0.1x | -67% | 100% | 120 |
-| 14 | Pixel API | api.ai-pixel.online | 0.1x | -67% | 100% | 118 |
-| 15 | 云影 API | yyapi.cloud | 0.1x | -67% | 100% | 118 |
-| 16 | 羚羊AI | mv88.cn | 0.1x | -67% | 100% | 115 |
-| 17 | GreatWall Link | greatwalllink.top | 0.1x | -67% | 100% | 113 |
-| 18 | RelayCat | relaycat.best | 0.1x | -67% | 100% | 106 |
-| 19 | 豆角API | apihub.hangfeizk.com | 0.1x | -67% | 100% | 105 |
-| 20 | 忘川 | image.123uq.com | 0.1x | -67% | 100% | 104 |
-| 21 | LingShu AI | api.strategyhub.cc | 0.1x | -67% | 100% | 100 |
-| 22 | Lbwnb API | lbwnbclass666.ccwu.cc | 0.1x | -67% | 100% | 99 |
-| 23 | OnlyCode | ai.realseek.wiki | 0.1x | -67% | 100% | 97 |
+| 1 | 良心 API | liangxinapi.top | 0.1x | -67% | 100% | 393 |
+| 2 | deepkey.top | deepkey.top | 0.1x | -67% | 100% | 383 |
+| 3 | OpenLux | api.openlux.ai | 0.1x | -67% | 100% | 284 |
+| 4 | 深流 API | api.deepflowapi.com | 0.1x | -67% | 100% | 284 |
+| 5 | 汪汪の中转站 | api.hyhawang.com | 0.1x | -67% | 100% | 221 |
+| 6 | ZhongY API | ai.zyyun.xyz | 0.1x | -67% | 100% | 213 |
+| 7 | Whale API | api.open.xiaojingai.com | 0.1x | -67% | 100% | 162 |
+| 8 | 极刻 · ZeekAI | api.zeekai.cc | 0.1x | -67% | 100% | 137 |
+| 9 | EthanCode | api.ethancode.xyz | 0.1x | -67% | 100% | 130 |
+| 10 | Sources Code | sourcesdata.com | 0.1x | -67% | 100% | 130 |
+| 11 | ZLKpro api | zlkpro.tech | 0.1x | -67% | 100% | 124 |
+| 12 | x-llm | x-llm.cc | 0.1x | -67% | 100% | 123 |
+| 13 | FURRY API | api.furryforum.com | 0.1x | -67% | 100% | 117 |
+| 14 | 羚羊AI | mv88.cn | 0.1x | -67% | 100% | 115 |
+| 15 | GreatWall Link | greatwalllink.top | 0.1x | -67% | 100% | 113 |
+| 16 | Pixel API | api.ai-pixel.online | 0.1x | -67% | 100% | 113 |
+| 17 | JBB 金贝贝 | fc-bdu.pages.dev | 0.1x | -67% | 100% | 106 |
+| 18 | 云影 API | yyapi.cloud | 0.1x | -67% | 100% | 106 |
+| 19 | RelayCat | relaycat.best | 0.1x | -67% | 100% | 105 |
+| 20 | 豆角API | apihub.hangfeizk.com | 0.1x | -67% | 100% | 105 |
+| 21 | 忘川 | image.123uq.com | 0.1x | -67% | 100% | 104 |
+| 22 | Lbwnb API | lbwcxknb.vip | 0.1x | -67% | 100% | 102 |
+| 23 | LingShu AI | api.strategyhub.cc | 0.1x | -67% | 100% | 100 |
 | 24 | Tiny Buddy API | api.augmentproxy.com | 0.1x | -67% | 100% | 97 |
 | 25 | WINKCHAT | winkgo.xyz | 0.1x | -67% | 100% | 97 |
-| 26 | Webclaw AI | webclaw.bond | 0.1x | -67% | 100% | 95 |
-| 27 | 君の星辰 | ai.centos.hk | 0.1x | -67% | 100% | 90 |
+| 26 | OnlyCode | ai.realseek.wiki | 0.1x | -67% | 100% | 94 |
+| 27 | Webclaw AI | api.webclaw.bond | 0.1x | -67% | 100% | 90 |
 
 完整榜单：[https://tokenprice.cc/relay/gpt](https://tokenprice.cc/relay/gpt)
 

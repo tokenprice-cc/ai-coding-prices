@@ -1,14 +1,14 @@
 ---
 title: "DeepSeek 中转站推荐排行榜（每日更新）"
-description: "2,230 家支持 DeepSeek 的 API 中转站，实际倍率最低 0.05x，中位 0.5x。"
+description: "2,227 家支持 DeepSeek 的 API 中转站，实际倍率最低 0.05x，中位 0.5x。"
 permalink: /relay/deepseek/
 ---
 
 # DeepSeek 中转站推荐与排行
 
-> 2,230 家支持 DeepSeek 的 API 中转站，实际倍率最低 0.05x，中位 0.5x。
+> 2,227 家支持 DeepSeek 的 API 中转站，实际倍率最低 0.05x，中位 0.5x。
 
-数据更新：2026-12-13 22:14（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/deepseek)
+数据更新：2026-12-14 23:39（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/deepseek)
 
 ## DeepSeek 中转站精选推荐
 
@@ -16,59 +16,59 @@ permalink: /relay/deepseek/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | 汪汪の中转站 | api.hyhawang.com | 0.1x | 100% | 210 | 50 | https://tokenprice.cc/llm-gateway/hyhawang-com |
-| 2 | CKF AI TECH 小鸡农场 | api2.68886868.xyz | 0.1x | 100% | 189 | 50 | https://tokenprice.cc/llm-gateway/api2-68886868-xyz |
-| 3 | LinkAPI | linkapi.ai | 0.1x | 100% | 157 | 50 | https://tokenprice.cc/llm-gateway/linkapi-ai |
-| 4 | EthanCode | api.ethancode.xyz | 0.1x | 100% | 123 | 50 | https://tokenprice.cc/llm-gateway/ethancode-xyz |
-| 5 | ChusAPI | oc.qiyun.site | 0.1x | 100% | 95 | 50 | https://tokenprice.cc/llm-gateway/oc-qiyun-site |
-| 6 | 荔枝Ai | sudobug.top | 0.1x | 100% | 90 | 50 | https://tokenprice.cc/llm-gateway/sudobug-top |
-| 7 | NikoAPI | nikoapi.xyz | 0.1x | 100% | 86 | 50 | https://tokenprice.cc/llm-gateway/nikoapi-xyz |
-| 8 | 带派API | api.deepsb.com | 0.1x | 100% | 72 | 50 | https://tokenprice.cc/llm-gateway/deepsb-com |
-| 9 | KingAI | www.kingapi.xyz | 0.1x | 100% | 71 | 50 | https://tokenprice.cc/llm-gateway/kingapi-xyz |
-| 10 | BotNio | onefun.top | 0.1x | 100% | 61 | 50 | https://tokenprice.cc/llm-gateway/onefun-top |
+| 1 | 汪汪の中转站 | api.hyhawang.com | 0.1x | 100% | 210 | 51 | https://tokenprice.cc/llm-gateway/hyhawang-com |
+| 2 | CKF AI TECH 小鸡农场 | api.ckff.tech | 0.1x | 100% | 205 | 51 | https://tokenprice.cc/llm-gateway/ckff-tech |
+| 3 | LinkAPI | linkapi.ai | 0.1x | 100% | 163 | 51 | https://tokenprice.cc/llm-gateway/linkapi-ai |
+| 4 | EthanCode | api.ethancode.xyz | 0.1x | 100% | 125 | 51 | https://tokenprice.cc/llm-gateway/ethancode-xyz |
+| 5 | 荔枝Ai | sudobug.top | 0.1x | 100% | 91 | 51 | https://tokenprice.cc/llm-gateway/sudobug-top |
+| 6 | ChusAPI | oc.qiyun.site | 0.1x | 100% | 90 | 51 | https://tokenprice.cc/llm-gateway/oc-qiyun-site |
+| 7 | 佛爷API | api.988665.xyz | 0.1x | 100% | 87 | 51 | https://tokenprice.cc/llm-gateway/988665-xyz |
+| 8 | NikoAPI | nikoapi.xyz | 0.1x | 100% | 76 | 51 | https://tokenprice.cc/llm-gateway/nikoapi-xyz |
+| 9 | 森燃漫影 | gpt.qinnaonao.com | 0.1x | 100% | 75 | 51 | https://tokenprice.cc/llm-gateway/gpt-qinnaonao-com |
+| 10 | 带派API | api.deepsb.com | 0.1x | 100% | 72 | 51 | https://tokenprice.cc/llm-gateway/deepsb-com |
 
 ## 每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 |
 | --- | --- | --- | --- | --- | --- | --- |
-| deepseek-v4-pro | ¥8.84 | ¥26.5 | ¥0.07 | ¥0.2 | ¥0.66 | ¥1.98 |
+| deepseek-v4-pro | ¥8.83 | ¥26.5 | ¥0.07 | ¥0.2 | ¥0.66 | ¥1.98 |
 | deepseek-v3.2 | ¥1.87 | ¥2.68 | ¥0.01 | ¥0.02 | ¥0.14 | ¥0.2 |
-| deepseek-r1 | ¥3.68 | ¥14.7 | ¥0.03 | ¥0.11 | ¥0.28 | ¥1.09 |
+| deepseek-r1 | ¥3.68 | ¥14.6 | ¥0.03 | ¥0.11 | ¥0.28 | ¥1.09 |
 
 ## 倍率最低的前 30 名
 
 | 排名 | 站点 | 网址 | 实际倍率 | 比中位 | 可用性 | 模型数 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.055x | — | 100% | 124 |
-| 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.5x | — | 100% | 90 |
+| 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.5x | — | 96% | 90 |
 | 官方合作（固定第 1，不参与排名） | 卡拉 Khala | khala.online | 0.1x | — | 100% | 43 |
-| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -90% | 100% | 207 |
-| 2 | Sixoner AI中转站 | sub.sixoner.com | 0.05x | -90% | 100% | 151 |
-| 3 | Pixel API | api.ai-pixel.online | 0.05x | -90% | 100% | 123 |
-| 4 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -90% | 100% | 89 |
-| 5 | YeToken | yetoken.vip | 0.05x | -90% | 100% | 85 |
+| 1 | ZhongY API | ai.zyyun.xyz | 0.05x | -90% | 100% | 216 |
+| 2 | Sixoner AI中转站 | sub.sixoner.com | 0.05x | -90% | 100% | 156 |
+| 3 | Pixel API | api.ai-pixel.online | 0.05x | -90% | 100% | 125 |
+| 4 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -90% | 100% | 88 |
+| 5 | YeToken | yetoken.vip | 0.05x | -90% | 100% | 86 |
 | 6 | 派大星 | api.aigo0.com | 0.05x | -90% | 100% | 83 |
-| 7 | 遂人 API | api.haokun.de | 0.05x | -90% | 100% | 79 |
-| 8 | 星火AI 智能网关 | 8xh.pro | 0.05x | -90% | 100% | 74 |
+| 7 | 遂人 API | api.haokun.de | 0.05x | -90% | 100% | 80 |
+| 8 | 星火AI 智能网关 | 8xh.pro | 0.05x | -90% | 100% | 75 |
 | 9 | Oreniva | api.oreniva.com | 0.05x | -90% | 100% | 59 |
 | 10 | MiloRouter | milorouter.com | 0.05x | -90% | 100% | 32 |
 | 11 | ChooHub | choohub.net | 0.05x | -90% | 100% | 23 |
-| 12 | Sub2API | qwer069.com | 0.05x | -90% | 100% | 21 |
+| 12 | Sub2API | qwer069.com | 0.05x | -90% | 100% | 22 |
 | 13 | 百分之五 | ai.hdd.sb | 0.05x | -90% | 100% | 15 |
-| 14 | Ccode API | api.ccode.vip | 0.05x | -90% | 100% | 185 |
-| 15 | 章鱼公益平台 | zhangyuapi.com | 0.05x | -90% | 100% | 83 |
-| 16 | 星云AI | faojzoo.cn | 0.05x | -90% | 100% | 58 |
-| 17 | 毛豆API | maodouapi.cc | 0.05x | -90% | 100% | 68 |
-| 18 | 星舟API | ai.070798.xyz | 0.05x | -90% | 100% | 62 |
+| 14 | Ccode API | ccode.vip | 0.05x | -90% | 100% | 184 |
+| 15 | 章鱼公益平台 | zhangyuapi.com | 0.05x | -90% | 100% | 79 |
+| 16 | 星云AI | faojzoo.cn | 0.05x | -90% | 100% | 53 |
+| 17 | 毛豆API | maodouapi.cc | 0.05x | -90% | 100% | 65 |
+| 18 | 星舟API | ai.070798.xyz | 0.05x | -90% | 100% | 63 |
 | 19 | 秋API | vulcanapi.com | 0.05x | -90% | 100% | 180 |
-| 20 | S3AI API | api.furry.vg | 0.05x | -90% | 100% | 179 |
+| 20 | S3AI API | api.furry.vg | 0.05x | -90% | 100% | 175 |
 | 21 | Kunkunout API | api.kunkunout.qzz.io | 0.05x | -90% | 100% | 26 |
-| 22 | 摆烂中转站 | api.bailan.store | 0.05x | -90% | 100% | 45 |
-| 23 | 不良人AI | buliangrenai.com | 0.05x | -90% | 100% | 166 |
-| 24 | Taffy-Api | api.taffcloud.xyz | 0.05x | -90% | 100% | 83 |
+| 22 | 摆烂中转站 | api.bailan.store | 0.05x | -90% | 100% | 44 |
+| 23 | 不良人AI | buliangrenai.com | 0.05x | -90% | 100% | 167 |
+| 24 | Taffy-Api | api.taffcloud.xyz | 0.05x | -90% | 100% | 84 |
 | 25 | 421 | token.54421666.xyz | 0.05x | -90% | 100% | 72 |
-| 26 | Kimera奇美拉 API | kimera.cc | 0.05x | -90% | 100% | 109 |
-| 27 | olithm.com | olithm.com | 0.05x | -90% | 100% | 49 |
+| 26 | Kimera奇美拉 API | kimera.cc | 0.05x | -90% | 100% | 110 |
+| 27 | 算力太空 | suanlitaikong.com | 0.05x | -90% | 100% | 90 |
 
 完整榜单：[https://tokenprice.cc/relay/deepseek](https://tokenprice.cc/relay/deepseek)
 

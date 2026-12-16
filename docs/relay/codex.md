@@ -1,38 +1,38 @@
 ---
 title: "Codex 中转站推荐（每日更新）"
-description: "2,311 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。"
+description: "2,315 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。"
 permalink: /relay/codex/
 ---
 
 # Codex 中转站推荐与价格榜
 
-> 2,311 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。
+> 2,315 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。
 
-数据更新：2026-12-16 03:30（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/codex)
+数据更新：2026-12-16 20:36（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/codex)
 
 ## Codex 常用模型每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 官方缓存读取 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 | 有报价的站点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GPT-6.2 Sol | ¥13.4 | ¥67 | ¥0.67 | ¥0.2 | ¥0.75 | ¥0.5 | ¥2.5 | 2311 |
-| GPT-6.3 Astra | ¥53.6 | ¥268.1 | ¥2.68 | ¥0.8 | ¥3 | ¥2 | ¥10 | 2104 |
-| GPT-6.1 Terra | ¥6.7 | ¥33.5 | ¥0.335 | ¥0.1 | ¥0.5 | ¥0.35 | ¥1.75 | 1886 |
-| GPT-6 Luna | ¥0.67 | ¥3.35 | ¥0.067 | ¥0.011 | ¥0.055 | ¥0.1 | ¥0.5 | 1417 |
+| GPT-6.2 Sol | ¥13.4 | ¥67.1 | ¥0.671 | ¥0.2 | ¥0.75 | ¥0.5 | ¥2.5 | 2315 |
+| GPT-6.3 Astra | ¥53.7 | ¥268.3 | ¥2.68 | ¥0.8 | ¥3 | ¥2 | ¥10 | 2142 |
+| GPT-6.1 Terra | ¥6.71 | ¥33.5 | ¥0.335 | ¥0.1 | ¥0.5 | ¥0.35 | ¥1.75 | 1871 |
+| GPT-6 Luna | ¥0.671 | ¥3.35 | ¥0.067 | ¥0.01 | ¥0.051 | ¥0.1 | ¥0.5 | 1416 |
 
 ## Codex 中转站精选推荐
 
 | # | 站点 | 网址 | GPT-6.2 Sol 输入 | GPT-6.2 Sol 输出 | 缓存读取 | 可用性 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Pixel API | api.ai-pixel.online | ¥0.2 | ¥0.75 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/ai-pixel-online |
-| 2 | AIGC Pro | eo.aigcpro.org | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/eo-aigcpro-org |
-| 3 | CodePlan | codeplan.codes | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/codeplan-codes |
-| 4 | CVAPI | cvapi.vip | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/cvapi-vip |
-| 5 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/deepkey-top |
-| 6 | Desuwa小站 | aiapi.satoharakumi.com | ¥0.2 | ¥1 | ¥0.25 | 100% | 52 | https://tokenprice.cc/llm-gateway/aiapi-satoharakumi-com |
-| 7 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/duckcoding-ai |
-| 8 | EthanCode | api.ethancode.xyz | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/ethancode-xyz |
-| 9 | Feng API | fengai.cloud | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/fengai-cloud |
-| 10 | GreatWall Link | gwlink.cc | ¥0.2 | ¥1 | ¥0.01 | 100% | 52 | https://tokenprice.cc/llm-gateway/gwlink-cc |
+| 1 | Pixel API | api.ai-pixel.online | ¥0.2 | ¥0.75 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/ai-pixel-online |
+| 2 | AIGC Pro | eo.aigcpro.org | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/eo-aigcpro-org |
+| 3 | CodePlan | codeplan.codes | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/codeplan-codes |
+| 4 | CVAPI | cvapi.vip | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/cvapi-vip |
+| 5 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/deepkey-top |
+| 6 | Desuwa小站 | aiapi.satoharakumi.com | ¥0.2 | ¥1 | ¥0.25 | 100% | 53 | https://tokenprice.cc/llm-gateway/aiapi-satoharakumi-com |
+| 7 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/duckcoding-ai |
+| 8 | EthanCode | api.ethancode.xyz | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/ethancode-xyz |
+| 9 | Feng API | fengai.cloud | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/fengai-cloud |
+| 10 | GreatWall Link | gwlink.cc | ¥0.2 | ¥1 | ¥0.01 | 100% | 53 | https://tokenprice.cc/llm-gateway/gwlink-cc |
 
 ## 价格最低的前 30 名
 
@@ -45,29 +45,29 @@ permalink: /relay/codex/
 | 1 | Pixel API | api.ai-pixel.online | ¥0.2 | ¥0.75 | 0.1x | ¥0.01 | ¥0.8 | ¥3 | 100% |
 | 2 | 1pkAPI | 1pkapi.com | ¥0.2 | ¥1 | 0.1x | — | ¥0.8 | ¥4 | 100% |
 | 3 | AIGC Pro | eo.aigcpro.org | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 4 | AiKey | aikey.work | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 5 | AITonse | api.aitonse.com | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 6 | cheng | api.cheng.pink | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 7 | CodePlan | codeplan.codes | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 8 | codex666ai | codex666ai.com | ¥0.2 | ¥1 | 0.1x | — | ¥1.12 | ¥5.6 | 100% |
-| 9 | CVAPI | cvapi.vip | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 10 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 11 | Desuwa小站 | aiapi.satoharakumi.com | ¥0.2 | ¥1 | 0.1x | ¥0.25 | — | — | 100% |
-| 12 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 4 | AITonse | api.aitonse.com | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 5 | cheng | api.cheng.pink | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 6 | CodePlan | codeplan.codes | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 7 | codex666ai | codex666ai.com | ¥0.2 | ¥1 | 0.1x | — | ¥1.12 | ¥5.6 | 100% |
+| 8 | CVAPI | cvapi.vip | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 9 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 10 | Desuwa小站 | aiapi.satoharakumi.com | ¥0.2 | ¥1 | 0.1x | ¥0.25 | — | — | 100% |
+| 11 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 12 | DunDun · 吨吨 | dunduntoken.com | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 | 13 | EthanCode | api.ethancode.xyz | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 | 14 | Feng API | fengai.cloud | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 | 15 | GreatWall Link | gwlink.cc | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 | 16 | Hoviw API | ai.hoviw.com | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 17 | JBB 金贝贝 | fc-bdu.pages.dev | ¥0.2 | ¥1 | 0.1x | ¥0.02 | ¥0.8 | ¥4 | 100% |
-| 18 | Lbwnb API | lbwcxknb.vip | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 19 | MeMe API | memeapi.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 20 | ModNex | modnex.cc | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 21 | MollyCloud | mollycloud.cn | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 22 | New API | api.aisecur1ty.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 23 | NikoAPI | nikoapi.xyz | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 24 | OHLAO AI | fast.ohlao.cfd | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 25 | OnlyCode | ai.realseek.wiki | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 26 | Prinput | prinput.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 17 | Lbwnb API | lbwcxknb.vip | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 18 | LinkAPI | linkapi.cc | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 19 | ModNex | modnex.cc | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 20 | MollyCloud | mollycloud.cn | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 21 | New API | api.aisecur1ty.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 22 | NikoAPI | nikoapi.xyz | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 23 | OHLAO AI | fast.ohlao.cfd | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 24 | OnlyCode | ai.realseek.wiki | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 25 | Prinput | prinput.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 26 | Rui-AI | venustoria.com | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 
 完整榜单：[https://tokenprice.cc/relay/codex](https://tokenprice.cc/relay/codex)
 

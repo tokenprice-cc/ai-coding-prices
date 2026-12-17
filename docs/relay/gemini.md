@@ -1,14 +1,14 @@
 ---
 title: "Gemini 中转站推荐排行榜（每日更新）"
-description: "2,127 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。"
+description: "2,125 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。"
 permalink: /relay/gemini/
 ---
 
 # Gemini 中转站推荐与排行
 
-> 2,127 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。
+> 2,125 家支持 Gemini 的 API 中转站，实际倍率最低 0.1x，中位 0.8x。
 
-数据更新：2026-12-16 20:31（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/gemini)
+数据更新：2026-12-17 15:25（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/gemini)
 
 ## Gemini 中转站精选推荐
 
@@ -22,7 +22,7 @@ permalink: /relay/gemini/
 | 4 | 酷爱API | api.kuai.host | 0.18x | 100% | 277 | — | https://tokenprice.cc/llm-gateway/kuai-host |
 | 5 | 词元 API | ciyuan.today | 0.18x | 100% | 277 | — | https://tokenprice.cc/llm-gateway/ciyuan-today |
 | 6 | myhot | api.5585387.xyz | 0.18x | 100% | 94 | — | https://tokenprice.cc/llm-gateway/5585387-xyz |
-| 7 | TK API | tkapi.cc.cd | 0.18x | 100% | 165 | — | https://tokenprice.cc/llm-gateway/tkapi-cc-cd |
+| 7 | TK API | ai.tkapi.site | 0.18x | 100% | 132 | — | https://tokenprice.cc/llm-gateway/ai-tkapi-site |
 | 8 | ZipFlow | api.zipflow.xyz | 0.18x | 100% | 79 | — | https://tokenprice.cc/llm-gateway/zipflow-xyz |
 | 9 | Z30 Ai | z30.top | 0.18x | 100% | 38 | — | https://tokenprice.cc/llm-gateway/z30-top |
 | 10 | 浅夜の梦 | newapi.qianqianye.com | 0.18x | 100% | 97 | — | https://tokenprice.cc/llm-gateway/newapi-qianqianye-com |
@@ -39,36 +39,36 @@ permalink: /relay/gemini/
 
 | 排名 | 站点 | 网址 | 实际倍率 | 比中位 | 可用性 | 模型数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.3x | — | 100% | 125 |
+| 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.3x | — | 100% | 121 |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.5x | — | 100% | 95 |
 | 官方合作（固定第 1，不参与排名） | CodeKey | codekey.ai | 0.3x | — | 100% | 54 |
 | 1 | Offices AI | officesai.top | 0.1x | -88% | 100% | 168 |
 | 2 | 夜总会 | api.yezonghui.org | 0.1x | -88% | 100% | 166 |
 | 3 | EthanCode | api.ethancode.xyz | 0.1x | -88% | 100% | 131 |
-| 4 | 云影 API | zl.yyapi.cloud | 0.1x | -88% | 100% | 107 |
+| 4 | 云影 API | zl.yyapi.cloud | 0.1x | -88% | 100% | 110 |
 | 5 | NikoAPI | nikoapi.xyz | 0.1x | -88% | 100% | 76 |
-| 6 | 天才第一步-歪歪纸尿裤 | ai.939593.xyz | 0.1x | -88% | 100% | 72 |
+| 6 | 天才第一步-歪歪纸尿裤 | ai.939593.xyz | 0.1x | -88% | 100% | 75 |
 | 7 | XingWan Club | xingwan.store | 0.1x | -88% | 100% | 45 |
-| 8 | 章鱼公益平台 | zhangyuapi.com | 0.1x | -88% | 100% | 79 |
+| 8 | 章鱼公益平台 | zhangyuapi.com | 0.1x | -88% | 100% | 77 |
 | 9 | 水果的API | newapi.wad4614.cn | 0.1x | -88% | 100% | 37 |
 | 10 | 6345ywz API | api.6345ywz.cn | 0.1x | -88% | 100% | 178 |
 | 11 | NLAPI | newapi.relayport17.asia | 0.1x | -88% | 100% | 87 |
 | 12 | New API | api.xiaoyaoxx.cn | 0.1x | -88% | 100% | 132 |
-| 13 | ZLKpro api | api.zlkpro.tech | 0.1x | -88% | 100% | 122 |
+| 13 | ZLKpro api | api.zlkpro.tech | 0.1x | -88% | 100% | 131 |
 | 14 | 哈基米API | api.hilxyo.cn | 0.1x | -88% | 100% | 107 |
 | 15 | shwll | shwll.cn | 0.1x | -87% | 100% | 37 |
-| 16 | Blank API | blankapi.com | 0.1x | -87% | 100% | 39 |
-| 17 | 超参池 | cc2.cx | 0.1x | -87% | 100% | 325 |
-| 18 | Neco Api | api.sbbbbbbbbb.xyz | 0.1x | -87% | 99% | 39 |
-| 19 | deepkey.top | us.deepkey.top | 0.12x | -85% | 100% | 388 |
-| 20 | 毛利api | openkun.xyz | 0.12x | -85% | 100% | 33 |
-| 21 | MuMu | sub.xiiqtg.vip | 0.12x | -85% | 100% | 5 |
-| 22 | CC API | api.ycapi.xyz | 0.12x | -85% | 100% | 241 |
-| 23 | Uno Router | api.unorouter.com | 0.12x | -85% | 100% | 127 |
-| 24 | Star API | token.stellaisle.com | 0.12x | -85% | 100% | 127 |
-| 25 | FetchTokens | fetchtokens.com | 0.12x | -85% | 100% | 51 |
-| 26 | 胖虎API | relay-tech.asia | 0.12x | -85% | 100% | 127 |
-| 27 | Rivo 川流 | api.rivoapi.com | 0.12x | -85% | 88% | 69 |
+| 16 | 超参池 | cc2.cx | 0.1x | -87% | 100% | 325 |
+| 17 | Neco Api | api.sbbbbbbbbb.xyz | 0.1x | -87% | 100% | 39 |
+| 18 | deepkey.top | us.deepkey.top | 0.12x | -85% | 100% | 388 |
+| 19 | 毛利api | openkun.xyz | 0.12x | -85% | 100% | 33 |
+| 20 | MuMu | sub.xiiqtg.vip | 0.12x | -85% | 100% | 5 |
+| 21 | CC API | api.ycapi.xyz | 0.12x | -85% | 100% | 241 |
+| 22 | Star API | api.stellaisle.com | 0.12x | -85% | 100% | 127 |
+| 23 | FetchTokens | fetchtokens.com | 0.12x | -85% | 100% | 51 |
+| 24 | 胖虎API | relay-tech.asia | 0.12x | -85% | 100% | 127 |
+| 25 | Vectrust | api.openai-next.com | 0.13x | -84% | 100% | 487 |
+| 26 | TT api | wqdsjhaoai.site | 0.13x | -84% | 100% | 93 |
+| 27 | For API | foropencode.com | 0.13x | -84% | 100% | 48 |
 
 完整榜单：[https://tokenprice.cc/relay/gemini](https://tokenprice.cc/relay/gemini)
 

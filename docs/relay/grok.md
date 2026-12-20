@@ -1,14 +1,14 @@
 ---
 title: "Grok 中转站推荐排行榜（每日更新）"
-description: "1,747 家支持 Grok 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。"
+description: "1,737 家支持 Grok 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。"
 permalink: /relay/grok/
 ---
 
 # Grok 中转站推荐与排行
 
-> 1,747 家支持 Grok 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
+> 1,737 家支持 Grok 的 API 中转站，实际倍率最低 0.1x，中位 0.3x。
 
-数据更新：2026-12-19 14:36（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/grok)
+数据更新：2026-12-20 14:40（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/grok)
 
 ## Grok 中转站精选推荐
 
@@ -16,16 +16,16 @@ permalink: /relay/grok/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | CKF AI TECH 小鸡农场 | api.ckff.tech | 0.1x | 100% | 184 | — | https://tokenprice.cc/llm-gateway/ckff-tech |
+| 1 | CKF AI TECH 小鸡农场 | api.ckff.tech | 0.1x | 100% | 183 | — | https://tokenprice.cc/llm-gateway/ckff-tech |
 | 2 | ModuRelay | ai.zhihengxiangyu.com | 0.1x | 100% | 103 | — | https://tokenprice.cc/llm-gateway/ai-zhihengxiangyu-com |
 | 3 | DuckCoding | www.duckcoding.ai | 0.1x | 100% | 89 | — | https://tokenprice.cc/llm-gateway/duckcoding-ai |
 | 4 | LingxiCode | new.050602.xyz | 0.1x | 100% | 76 | — | https://tokenprice.cc/llm-gateway/new-050602-xyz |
 | 5 | 带派API | api.deepsb.com | 0.1x | 100% | 73 | — | https://tokenprice.cc/llm-gateway/deepsb-com |
 | 6 | BotNio | onefun.top | 0.1x | 100% | 63 | — | https://tokenprice.cc/llm-gateway/onefun-top |
-| 7 | 一元模型 | 1yapi.com | 0.1x | 100% | 62 | — | https://tokenprice.cc/llm-gateway/1yapi-com |
-| 8 | 鱼鱼连线 | app.yylx.io | 0.1x | 100% | 59 | — | https://tokenprice.cc/llm-gateway/app-yylx-io |
-| 9 | Husky API | pvpapi.com | 0.1x | 100% | 53 | — | https://tokenprice.cc/llm-gateway/pvpapi-com |
-| 10 | 赞AI | api.seanzan.com | 0.1x | 100% | 49 | — | https://tokenprice.cc/llm-gateway/seanzan-com |
+| 7 | Oreniva | api.oreniva.com | 0.1x | 100% | 63 | — | https://tokenprice.cc/llm-gateway/oreniva-com |
+| 8 | 一元模型 | 1yapi.com | 0.1x | 100% | 62 | — | https://tokenprice.cc/llm-gateway/1yapi-com |
+| 9 | 鱼鱼连线 | app.yylx.io | 0.1x | 100% | 60 | — | https://tokenprice.cc/llm-gateway/app-yylx-io |
+| 10 | Husky API | pvpapi.com | 0.1x | 100% | 53 | — | https://tokenprice.cc/llm-gateway/pvpapi-com |
 
 ## 每百万词元价格（人民币）
 
@@ -39,36 +39,36 @@ permalink: /relay/grok/
 
 | 排名 | 站点 | 网址 | 实际倍率 | 比中位 | 可用性 | 模型数 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.12x | — | 100% | 73 |
-| 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.2x | — | 100% | 95 |
+| 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.12x | — | 100% | 121 |
+| 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.2x | — | 100% | 96 |
 | 官方合作（固定第 1，不参与排名） | 卡拉 Khala | khala.online | 0.25x | — | 100% | 66 |
-| 官方合作（固定第 1，不参与排名） | CodeKey | codekey.ai | 0.11x | — | 100% | 54 |
-| 1 | CKF AI TECH 小鸡农场 | api.ckff.tech | 0.1x | -67% | 100% | 184 |
+| 官方合作（固定第 1，不参与排名） | CodeKey | codekey.ai | 0.11x | — | 100% | 55 |
+| 1 | CKF AI TECH 小鸡农场 | api.ckff.tech | 0.1x | -67% | 100% | 183 |
 | 2 | ModuRelay | ai.zhihengxiangyu.com | 0.1x | -67% | 100% | 103 |
 | 3 | DuckCoding | www.duckcoding.ai | 0.1x | -67% | 100% | 89 |
 | 4 | LingxiCode | new.050602.xyz | 0.1x | -67% | 100% | 76 |
 | 5 | 带派API | api.deepsb.com | 0.1x | -67% | 100% | 73 |
 | 6 | BotNio | onefun.top | 0.1x | -67% | 100% | 63 |
-| 7 | 一元模型 | 1yapi.com | 0.1x | -67% | 100% | 62 |
-| 8 | 鱼鱼连线 | app.yylx.io | 0.1x | -67% | 100% | 59 |
-| 9 | Husky API | pvpapi.com | 0.1x | -67% | 100% | 53 |
-| 10 | 赞AI | api.seanzan.com | 0.1x | -67% | 100% | 49 |
-| 11 | XingWan Club | tz.xingwan.store | 0.1x | -67% | 100% | 45 |
-| 12 | LT AI | ai.ltcraft.cn | 0.1x | -67% | 100% | 43 |
-| 13 | nexfaro 探索科技 | ai.nexfaro.com | 0.1x | -67% | 100% | 42 |
-| 14 | api123.top | api123.icu | 0.1x | -67% | 100% | 39 |
-| 15 | 77code | code.77code.fun | 0.1x | -67% | 100% | 27 |
-| 16 | Ant API | api.antlinks.cc | 0.1x | -67% | 100% | 15 |
-| 17 | 聚合api服务 | xeduapi.com | 0.1x | -67% | 100% | 6 |
-| 18 | CC API | api.ycapi.xyz | 0.1x | -67% | 100% | 241 |
-| 19 | SuperCodes | supercodes.vip | 0.1x | -67% | 100% | 159 |
-| 20 | OneChat API | api.onechats.top | 0.1x | -67% | 100% | 155 |
-| 21 | 巨浪ai | 514claude.xyz | 0.1x | -67% | 100% | 126 |
-| 22 | 露米娅API | xn--1ys141f4ks.com | 0.1x | -67% | 100% | 115 |
-| 23 | 星枢 AI | claudeaihub.cloud | 0.1x | -67% | 100% | 111 |
-| 24 | 优云API | yycode.net | 0.1x | -67% | 100% | 70 |
-| 25 | 鹊桥 | 5202828.xyz | 0.1x | -67% | 100% | 60 |
-| 26 | 木瓜 API | api.mugua.link | 0.1x | -67% | 100% | 51 |
+| 7 | Oreniva | api.oreniva.com | 0.1x | -67% | 100% | 63 |
+| 8 | 一元模型 | 1yapi.com | 0.1x | -67% | 100% | 62 |
+| 9 | 鱼鱼连线 | app.yylx.io | 0.1x | -67% | 100% | 60 |
+| 10 | Husky API | pvpapi.com | 0.1x | -67% | 100% | 53 |
+| 11 | 赞AI | api.seanzan.com | 0.1x | -67% | 100% | 49 |
+| 12 | XingWan Club | xingwan.store | 0.1x | -67% | 100% | 45 |
+| 13 | LT AI | ai.lt4net.org | 0.1x | -67% | 100% | 43 |
+| 14 | nexfaro 探索科技 | ai.nexfaro.com | 0.1x | -67% | 100% | 43 |
+| 15 | api123.top | api123.top | 0.1x | -67% | 100% | 39 |
+| 16 | 77code | 77code.cn | 0.1x | -67% | 100% | 27 |
+| 17 | Ant API | api.antlinks.cc | 0.1x | -67% | 100% | 15 |
+| 18 | 聚合api服务 | xeduapi.com | 0.1x | -67% | 100% | 6 |
+| 19 | CC API | api.ycapi.xyz | 0.1x | -67% | 100% | 241 |
+| 20 | SuperCodes | supercodes.vip | 0.1x | -67% | 100% | 159 |
+| 21 | OneChat API | api.onechats.top | 0.1x | -67% | 100% | 155 |
+| 22 | 巨浪ai | 514claude.xyz | 0.1x | -67% | 100% | 126 |
+| 23 | 露米娅API | xn--1ys141f4ks.com | 0.1x | -67% | 100% | 117 |
+| 24 | 星枢 AI | claudeaihub.cloud | 0.1x | -67% | 100% | 111 |
+| 25 | 优云API | yycode.net | 0.1x | -67% | 100% | 71 |
+| 26 | 鹊桥 | 5202828.xyz | 0.1x | -67% | 100% | 61 |
 
 完整榜单：[https://tokenprice.cc/relay/grok](https://tokenprice.cc/relay/grok)
 

@@ -1,14 +1,14 @@
 ---
 title: "Claude 中转站推荐排行榜（每日更新）"
-description: "2,609 家支持 Claude 的 API 中转站，实际倍率最低 0.1x，中位 0.6x。"
+description: "2,862 家支持 Claude 的 API 中转站，实际倍率最低 0.1x，中位 0.7x。"
 permalink: /relay/claude/
 ---
 
 # Claude 中转站推荐与排行
 
-> 2,609 家支持 Claude 的 API 中转站，实际倍率最低 0.1x，中位 0.6x。
+> 2,862 家支持 Claude 的 API 中转站，实际倍率最低 0.1x，中位 0.7x。
 
-数据更新：2026-12-22 15:21（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/claude)
+数据更新：2026-12-23 15:26（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/claude)
 
 ## Claude 中转站精选推荐
 
@@ -16,59 +16,59 @@ permalink: /relay/claude/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Offices AI | officesai.top | 0.12x | 100% | 168 | 59 | https://tokenprice.cc/llm-gateway/officesai-top |
-| 2 | Bot Compute Fabric | xn--15q04w3tg4kio0a.com | 0.12x | 100% | 680 | 58 | https://tokenprice.cc/llm-gateway/xn-15q04w3tg4kio0a-com |
-| 3 | 良心 API | liangxinapi.top | 0.12x | 100% | 399 | 58 | https://tokenprice.cc/llm-gateway/liangxinapi-top |
-| 4 | Getezo中转 | 1.cnmz.de | 0.12x | 100% | 104 | 58 | https://tokenprice.cc/llm-gateway/1-cnmz-de |
-| 5 | 迈威AI | api.mxwell.ai | 0.12x | 100% | 78 | 58 | https://tokenprice.cc/llm-gateway/mxwell-ai |
-| 6 | 带派API | api.deepsb.com | 0.12x | 100% | 73 | 58 | https://tokenprice.cc/llm-gateway/deepsb-com |
-| 7 | Kong API | sub2api.akakong.cloud | 0.12x | 100% | 65 | 58 | https://tokenprice.cc/llm-gateway/sub2api-akakong-cloud |
-| 8 | 99AI | 99ai.club | 0.12x | 100% | 47 | 58 | https://tokenprice.cc/llm-gateway/99ai-club |
-| 9 | 咕咕鸟 | ggniao.com | 0.12x | 100% | 44 | 58 | https://tokenprice.cc/llm-gateway/ggniao-com |
-| 10 | HaHa Code | hahacode.com | 0.12x | 100% | 29 | 58 | https://tokenprice.cc/llm-gateway/hahacode-com |
+| 1 | Xiny | api.heartyuan.com | 0.14x | 100% | 40 | 56 | https://tokenprice.cc/llm-gateway/heartyuan-com |
+| 2 | StarchenAPI | api.starchenapi.xyz | 0.14x | 100% | 98 | 59 | https://tokenprice.cc/llm-gateway/starchenapi-xyz |
+| 3 | UoCode | us.uocode.com | 0.14x | 100% | 42 | 59 | https://tokenprice.cc/llm-gateway/us-uocode-com |
+| 4 | QT中转站 | api.qtrader.cc | 0.14x | 100% | 62 | 59 | https://tokenprice.cc/llm-gateway/qtrader-cc |
+| 5 | BBAPI | bbapi.ainivox.cn | 0.14x | 100% | 88 | 59 | https://tokenprice.cc/llm-gateway/bbapi-ainivox-cn |
+| 6 | 二狗子 | ergouzi.life | 0.15x | 100% | 73 | 59 | https://tokenprice.cc/llm-gateway/ergouzi-life |
+| 7 | Aicca | ai.aicca.cc | 0.15x | 100% | 53 | 59 | https://tokenprice.cc/llm-gateway/ai-aicca-cc |
+| 8 | Yusr.ai | yusr.ai | 0.15x | 100% | 41 | 59 | https://tokenprice.cc/llm-gateway/yusr-ai |
+| 9 | 悟空API | wukong.support | 0.15x | 100% | 287 | 60 | https://tokenprice.cc/llm-gateway/wukong-support |
+| 10 | 深流 API | api.deepflowapi.com | 0.15x | 100% | 276 | 59 | https://tokenprice.cc/llm-gateway/deepflowapi-com |
 
 ## 每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 |
 | --- | --- | --- | --- | --- | --- | --- |
-| claude-fable-5-2 | ¥53.7 | ¥268.5 | ¥0.8 | ¥4 | ¥4.8 | ¥24 |
-| claude-opus-5-6 | ¥26.8 | ¥134.2 | ¥0.4 | ¥2 | ¥2.4 | ¥12 |
-| claude-sonnet-5-6 | ¥13.4 | ¥67.1 | ¥0.2 | ¥1 | ¥1.2 | ¥6 |
+| claude-fable-5-2 | ¥53.7 | ¥268.5 | ¥0.8 | ¥4 | ¥5.6 | ¥28 |
+| claude-opus-5-6 | ¥26.8 | ¥134.2 | ¥0.4 | ¥2 | ¥2.8 | ¥14 |
+| claude-sonnet-5-6 | ¥13.4 | ¥67.1 | ¥0.2 | ¥1 | ¥1.4 | ¥7 |
 
 ## 倍率最低的前 30 名
 
 | 排名 | 站点 | 网址 | 实际倍率 | 比中位 | 可用性 | 模型数 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.045x | — | 100% | 123 |
-| 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.25x | — | 100% | 98 |
-| 官方合作（固定第 1，不参与排名） | 卡拉 Khala | khala.online | 0.1x | — | 100% | 66 |
+| 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.25x | — | 100% | 95 |
+| 官方合作（固定第 1，不参与排名） | 卡拉 Khala | khala.online | 0.1x | — | 100% | 68 |
 | 官方合作（固定第 1，不参与排名） | CodeKey | codekey.ai | 0.05x | — | 100% | 57 |
 | 官方合作（固定第 1，不参与排名） | MyToken API | mytk.lol | 0.25x | — | 100% | 80 |
-| 1 | Vm2 | vm2.pro | 0.1x | -83% | 100% | 589 |
-| 2 | deepkey.top | deepkey.top | 0.1x | -83% | 100% | 426 |
-| 3 | 词元神 - 全球AI聚合平台 | api.ciyuanshen.top | 0.1x | -83% | 100% | 333 |
-| 4 | YUapi | yuaiapi.com | 0.1x | -83% | 100% | 225 |
-| 5 | Token101 | token101.site | 0.1x | -83% | 100% | 198 |
-| 6 | 河图 | api.hetune.top | 0.1x | -83% | 100% | 197 |
-| 7 | Model101 | model101.cf-cdn.site | 0.1x | -83% | 100% | 169 |
-| 8 | codex666ai | api.codex666ai.com | 0.1x | -83% | 100% | 161 |
-| 9 | 荔枝Ai | sudobug.top | 0.1x | -83% | 100% | 158 |
-| 10 | Codework 按量计费站 | coding101.cf-cdn.site | 0.1x | -83% | 100% | 156 |
-| 11 | CodePlan | codeplan.codes | 0.1x | -83% | 100% | 152 |
-| 12 | Codework API 订阅站 | codex101.cf-cdn.site | 0.1x | -83% | 100% | 148 |
-| 13 | EthanCode | api.ethancode.xyz | 0.1x | -83% | 100% | 142 |
-| 14 | Sixoner AI中转站 | sub.sixoner.com | 0.1x | -83% | 100% | 130 |
-| 15 | CaMeL ToB | b.kr777.top | 0.1x | -83% | 100% | 123 |
-| 16 | LLM Hub | llmhub.uk | 0.1x | -83% | 100% | 113 |
-| 17 | 夜总会 | api.yezonghui.org | 0.1x | -83% | 100% | 111 |
-| 18 | OnlyCode | ai.realseek.wiki | 0.1x | -83% | 100% | 99 |
-| 19 | Tokenn.Site | tokenn.site | 0.1x | -83% | 100% | 97 |
-| 20 | GreatWall Link | gwlink.cc | 0.1x | -83% | 100% | 96 |
-| 21 | Webclaw AI | api.webclaw.bond | 0.1x | -83% | 100% | 88 |
-| 22 | 君の星辰 | ai.centos.hk | 0.1x | -83% | 100% | 87 |
-| 23 | DuckCoding | www.duckcoding.ai | 0.1x | -83% | 100% | 80 |
-| 24 | iKun AI | api.ikunai.xyz | 0.1x | -83% | 100% | 78 |
-| 25 | ScAI | api.scai.my | 0.1x | -83% | 100% | 78 |
+| 1 | Vm2 | vm2.pro | 0.1x | -86% | 100% | 589 |
+| 2 | deepkey.top | deepkey.top | 0.1x | -86% | 100% | 431 |
+| 3 | 词元神 - 全球AI聚合平台 | api.ciyuanshen.top | 0.1x | -86% | 100% | 332 |
+| 4 | YUapi | yuaiapi.com | 0.1x | -86% | 100% | 223 |
+| 5 | Token101 | token101.site | 0.1x | -86% | 100% | 197 |
+| 6 | 河图 | api.hetune.top | 0.1x | -86% | 100% | 197 |
+| 7 | Model101 | model101.cf-cdn.site | 0.1x | -86% | 100% | 169 |
+| 8 | 荔枝Ai | sudobug.top | 0.1x | -86% | 100% | 162 |
+| 9 | codex666ai | api.codex666ai.com | 0.1x | -86% | 100% | 161 |
+| 10 | Codework 按量计费站 | coding101.cf-cdn.site | 0.1x | -86% | 100% | 154 |
+| 11 | CodePlan | codeplan.codes | 0.1x | -86% | 100% | 153 |
+| 12 | Codework API 订阅站 | codex101.cf-cdn.site | 0.1x | -86% | 100% | 146 |
+| 13 | 酸奶AI（Consumer） | closedai.kylenqaq.com | 0.1x | -86% | 100% | 142 |
+| 14 | EthanCode | api.ethancode.xyz | 0.1x | -86% | 100% | 135 |
+| 15 | Stone API | stoneapi.cn | 0.1x | -86% | 100% | 127 |
+| 16 | CaMeL ToB | b.kr777.top | 0.1x | -86% | 100% | 123 |
+| 17 | Sixoner AI中转站 | sub.sixoner.com | 0.1x | -86% | 100% | 120 |
+| 18 | 88API-Token聚合平台 | 88api.ai | 0.1x | -86% | 100% | 114 |
+| 19 | LLM Hub | llmhub.ltd | 0.1x | -86% | 100% | 113 |
+| 20 | 夜总会 | api.yezonghui.org | 0.1x | -86% | 100% | 112 |
+| 21 | OnlyCode | ai.realseek.wiki | 0.1x | -86% | 100% | 100 |
+| 22 | GreatWall Link | greatwalllink.top | 0.1x | -86% | 100% | 97 |
+| 23 | ScAI | api.scai.my | 0.1x | -86% | 100% | 93 |
+| 24 | 君の星辰 | ai.centos.hk | 0.1x | -86% | 100% | 89 |
+| 25 | OneTop AI | onetopai.com | 0.1x | -86% | 100% | 87 |
 
 完整榜单：[https://tokenprice.cc/relay/claude](https://tokenprice.cc/relay/claude)
 

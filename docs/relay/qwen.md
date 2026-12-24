@@ -1,14 +1,14 @@
 ---
 title: "通义千问 Qwen 中转站推荐排行榜（每日更新）"
-description: "1,395 家支持 Qwen 的 API 中转站，实际倍率最低 0.05x，中位 0.73x。"
+description: "1,414 家支持 Qwen 的 API 中转站，实际倍率最低 0.05x，中位 0.73x。"
 permalink: /relay/qwen/
 ---
 
 # 通义千问 Qwen 中转站推荐与排行
 
-> 1,395 家支持 Qwen 的 API 中转站，实际倍率最低 0.05x，中位 0.73x。
+> 1,414 家支持 Qwen 的 API 中转站，实际倍率最低 0.05x，中位 0.73x。
 
-数据更新：2026-12-23 15:26（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/qwen)
+数据更新：2026-12-24 15:02（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/qwen)
 
 ## 通义千问 Qwen 中转站精选推荐
 
@@ -16,16 +16,16 @@ permalink: /relay/qwen/
 
 | # | 站点 | 网址 | 实际倍率 | 可用性 | 模型数 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | CodePlan | codeplan.codes | 0.15x | 100% | 153 | 59 | https://tokenprice.cc/llm-gateway/codeplan-codes |
-| 2 | 玄枢AI | xpivot.top | 0.15x | 100% | 158 | 59 | https://tokenprice.cc/llm-gateway/xpivot-top |
-| 3 | Tina-cooper | api.tina-cooper.top | 0.15x | 100% | 146 | 59 | https://tokenprice.cc/llm-gateway/tina-cooper-top |
-| 4 | 小护 | new.vethra.top | 0.15x | 100% | 121 | 59 | https://tokenprice.cc/llm-gateway/new-vethra-top |
-| 5 | YeToken | yetoken.vip | 0.15x | 100% | 108 | 59 | https://tokenprice.cc/llm-gateway/yetoken-vip |
-| 6 | Getezo中转 | 1.cnmz.de | 0.15x | 100% | 104 | 59 | https://tokenprice.cc/llm-gateway/1-cnmz-de |
-| 7 | EzAPI | ezapi.site | 0.15x | 100% | 74 | 59 | https://tokenprice.cc/llm-gateway/ezapi-site |
-| 8 | 咕咕鸟 | ggniao.com | 0.15x | 100% | 44 | 59 | https://tokenprice.cc/llm-gateway/ggniao-com |
-| 9 | TOK-AI | tokai.cc | 0.15x | 100% | 41 | 59 | https://tokenprice.cc/llm-gateway/tokai-cc |
-| 10 | 富贵SUP | fugui.im | 0.15x | 100% | 125 | 58 | https://tokenprice.cc/llm-gateway/fugui-im |
+| 1 | CodePlan | codeplan.codes | 0.15x | 100% | 159 | 60 | https://tokenprice.cc/llm-gateway/codeplan-codes |
+| 2 | 玄枢AI | xpivot.top | 0.15x | 100% | 166 | 60 | https://tokenprice.cc/llm-gateway/xpivot-top |
+| 3 | Tina-cooper | api.tina-cooper.top | 0.15x | 100% | 148 | 60 | https://tokenprice.cc/llm-gateway/tina-cooper-top |
+| 4 | 小护 | new.vethra.top | 0.15x | 100% | 121 | 60 | https://tokenprice.cc/llm-gateway/new-vethra-top |
+| 5 | Getezo中转 | 1.cnmz.de | 0.15x | 100% | 106 | 60 | https://tokenprice.cc/llm-gateway/1-cnmz-de |
+| 6 | YeToken | yetoken.vip | 0.15x | 100% | 103 | 60 | https://tokenprice.cc/llm-gateway/yetoken-vip |
+| 7 | EzAPI | ezapi.site | 0.15x | 100% | 87 | 60 | https://tokenprice.cc/llm-gateway/ezapi-site |
+| 8 | 咕咕鸟 | ggniao.com | 0.15x | 100% | 47 | 60 | https://tokenprice.cc/llm-gateway/ggniao-com |
+| 9 | TOK-AI | tokai.cc | 0.15x | 100% | 41 | 60 | https://tokenprice.cc/llm-gateway/tokai-cc |
+| 10 | 富贵SUP | fugui.im | 0.15x | 100% | 125 | 59 | https://tokenprice.cc/llm-gateway/fugui-im |
 
 ## 每百万词元价格（人民币）
 
@@ -41,34 +41,34 @@ permalink: /relay/qwen/
 | --- | --- | --- | --- | --- | --- | --- |
 | 官方合作（固定第 1，不参与排名） | 鑫旺Neko API | 790053500.com | 0.53x | — | 100% | 123 |
 | 官方合作（固定第 1，不参与排名） | cn.sidrune.ai | cn.sidrune.ai | 0.5x | — | 100% | 95 |
-| 官方合作（固定第 1，不参与排名） | MyToken API | mytk.lol | 0.15x | — | 100% | 80 |
+| 官方合作（固定第 1，不参与排名） | MyToken API | mytk.lol | 0.15x | — | 100% | 75 |
+| 官方合作（固定第 1，不参与排名） | 水滴API | api.openkun.xyz | 0.12x | — | 100% | 60 |
 | 1 | 可达鸭鸭 API | ai.kdysite.cloud | 0.05x | -93% | 100% | 89 |
-| 2 | 派大星 | api.aigo0.com | 0.05x | -93% | 100% | 87 |
-| 3 | 遂人 API | api.haokun.de | 0.05x | -93% | 100% | 80 |
-| 4 | Oreniva | api.oreniva.com | 0.05x | -93% | 100% | 65 |
+| 2 | 派大星 | api.aigo0.com | 0.05x | -93% | 100% | 86 |
+| 3 | 遂人 API | api.haokun.de | 0.05x | -93% | 100% | 81 |
+| 4 | Oreniva | api.oreniva.com | 0.05x | -93% | 100% | 67 |
 | 5 | 百分之五 | ai.hdd.sb | 0.05x | -93% | 100% | 15 |
 | 6 | Sub2API | llm.twinight.co | 0.05x | -93% | 100% | 140 |
 | 7 | 秋API | vulcanapi.com | 0.05x | -93% | 100% | 182 |
 | 8 | Kimera奇美拉 API | kimera.cc | 0.05x | -93% | 100% | 115 |
-| 9 | ZhongY API | ai.zhongygod.com | 0.05x | -93% | 100% | 244 |
-| 10 | ZLKPro API | api.zlkpro.tech | 0.05x | -93% | 100% | 139 |
-| 11 | 星火AI 智能网关 | 8xh.pro | 0.05x | -93% | 100% | 87 |
-| 12 | RapidApi | rapidapi.cc | 0.05x | -93% | 100% | 109 |
-| 13 | Mcapple HUB | api.mcapple.top | 0.05x | -93% | 97% | 85 |
-| 14 | NuoAPI | nuoapi.com | 0.05x | -93% | 83% | 112 |
-| 15 | S3AI API | api.furry.vg | 0.055x | -92% | 100% | 269 |
-| 16 | Helunox | ai.helunox.cc.cd | 0.055x | -92% | 100% | 135 |
+| 9 | ZhongY API | ai.zhongygod.com | 0.05x | -93% | 100% | 237 |
+| 10 | ZLKPro API | api.zlkpro.tech | 0.05x | -93% | 100% | 147 |
+| 11 | RapidApi | rapidapi.cc | 0.05x | -93% | 100% | 110 |
+| 12 | Mcapple HUB | api.mcapple.top | 0.05x | -93% | 99% | 85 |
+| 13 | NuoAPI | nuoapi.com | 0.05x | -93% | 90% | 113 |
+| 14 | S3AI API | api.furry.vg | 0.055x | -92% | 100% | 269 |
+| 15 | Helunox | ai.helunox.cc.cd | 0.055x | -92% | 100% | 135 |
+| 16 | Kedaya.ai | kedaya.ai | 0.055x | -92% | 100% | 87 |
 | 17 | 西宫API | xigong.cloud | 0.055x | -92% | 100% | 77 |
 | 18 | 世界树-艾朵 | api.eido.top | 0.056x | -92% | 100% | 1494 |
-| 19 | Aicca | ai.aicca.cc | 0.06x | -92% | 100% | 53 |
-| 20 | YUapi | yuaiapi.com | 0.06x | -92% | 100% | 223 |
-| 21 | AIAPIBANK | aiapibank.com | 0.06x | -92% | 100% | 181 |
-| 22 | 花落破甲中转站 | naa.to | 0.06x | -92% | 100% | 147 |
-| 23 | TK API | ai.tkapi.site | 0.06x | -92% | 100% | 126 |
-| 24 | 云影 API | yyapi.cloud | 0.06x | -92% | 100% | 114 |
-| 25 | 佛爷API | api.988665.xyz | 0.06x | -92% | 100% | 98 |
+| 19 | TK API | ai.tkapi.site | 0.058x | -92% | 100% | 151 |
+| 20 | Aicca | ai.aicca.cc | 0.06x | -92% | 100% | 53 |
+| 21 | YUapi | yuaiapi.com | 0.06x | -92% | 100% | 226 |
+| 22 | AIAPIBANK | aiapibank.com | 0.06x | -92% | 100% | 181 |
+| 23 | 云影 API | yyapi.cloud | 0.06x | -92% | 100% | 111 |
+| 24 | 花落破甲中转站 | naa.to | 0.06x | -92% | 100% | 100 |
+| 25 | 佛爷API | 988665.xyz | 0.06x | -92% | 100% | 98 |
 | 26 | 灵栈AI | lingzhan.top | 0.06x | -92% | 100% | 55 |
-| 27 | 天天想 AI | direct.hongai.co | 0.06x | -92% | 100% | 39 |
 
 完整榜单：[https://tokenprice.cc/relay/qwen](https://tokenprice.cc/relay/qwen)
 

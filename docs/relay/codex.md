@@ -1,38 +1,38 @@
 ---
 title: "Codex 中转站推荐（每日更新）"
-description: "2,606 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。"
+description: "2,607 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。"
 permalink: /relay/codex/
 ---
 
 # Codex 中转站推荐与价格榜
 
-> 2,606 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。
+> 2,607 家 API 中转站按 Codex 推荐的 GPT-6.2 Sol、GPT-6.3 Astra 每百万词元人民币价格排名。
 
-数据更新：2026-12-25 15:26（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/codex)
+数据更新：2026-12-26 15:30（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/codex)
 
 ## Codex 常用模型每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 官方缓存读取 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 | 有报价的站点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GPT-6.2 Sol | ¥13.4 | ¥66.9 | ¥0.669 | ¥0.2 | ¥0.2 | ¥0.52 | ¥2.6 | 2606 |
-| GPT-6.3 Astra | ¥53.5 | ¥267.5 | ¥2.68 | ¥0.8 | ¥0.8 | ¥2 | ¥10 | 2489 |
-| GPT-6.1 Terra | ¥6.69 | ¥33.4 | ¥0.334 | ¥0.1 | ¥0.1 | ¥0.35 | ¥1.75 | 2055 |
-| GPT-6 Luna | ¥0.669 | ¥3.34 | ¥0.067 | ¥0.011 | ¥0.055 | ¥0.1 | ¥0.5 | 1557 |
+| GPT-6.2 Sol | ¥13.4 | ¥66.9 | ¥0.669 | ¥0.2 | ¥0.2 | ¥0.5 | ¥2.5 | 2607 |
+| GPT-6.3 Astra | ¥53.5 | ¥267.5 | ¥2.68 | ¥0.8 | ¥0.8 | ¥2 | ¥10 | 2505 |
+| GPT-6.1 Terra | ¥6.69 | ¥33.4 | ¥0.334 | ¥0.1 | ¥0.1 | ¥0.35 | ¥1.75 | 2052 |
+| GPT-6 Luna | ¥0.669 | ¥3.34 | ¥0.067 | ¥0.011 | ¥0.055 | ¥0.1 | ¥0.5 | 1547 |
 
 ## Codex 中转站精选推荐
 
 | # | 站点 | 网址 | GPT-6.2 Sol 输入 | GPT-6.2 Sol 输出 | 缓存读取 | 可用性 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Pixel API | api.ai-pixel.online | ¥0.2 | ¥0.75 | ¥0.01 | 100% | 61 | https://tokenprice.cc/llm-gateway/ai-pixel-online |
-| 2 | AutoRouter | autorouter.io | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/autorouter-io |
-| 3 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/duckcoding-ai |
-| 4 | LingxiCode | new.050602.xyz | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/new-050602-xyz |
-| 5 | 百川汇智API | rivernexus.vip | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/rivernexus-vip |
-| 6 | AIGC Pro | eo.aigcpro.org | ¥0.2 | ¥1 | ¥0.01 | 100% | 61 | https://tokenprice.cc/llm-gateway/eo-aigcpro-org |
-| 7 | apikl.ai | api.apikl.ai | ¥0.2 | ¥1 | ¥0.01 | 100% | 61 | https://tokenprice.cc/llm-gateway/apikl-ai |
-| 8 | CodePlan | codeplan.codes | ¥0.2 | ¥1 | ¥0.01 | 100% | 61 | https://tokenprice.cc/llm-gateway/codeplan-codes |
-| 9 | CVAPI | cvapi.vip | ¥0.2 | ¥1 | ¥0.01 | 100% | 61 | https://tokenprice.cc/llm-gateway/cvapi-vip |
-| 10 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | ¥0.01 | 100% | 61 | https://tokenprice.cc/llm-gateway/deepkey-top |
+| 1 | Pixel API | api.ai-pixel.online | ¥0.2 | ¥0.75 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/ai-pixel-online |
+| 2 | AutoRouter | autorouter.io | ¥0.2 | ¥1 | ¥0.01 | 100% | 63 | https://tokenprice.cc/llm-gateway/autorouter-io |
+| 3 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | ¥0.01 | 100% | 63 | https://tokenprice.cc/llm-gateway/duckcoding-ai |
+| 4 | LingxiCode | new.050602.xyz | ¥0.2 | ¥1 | ¥0.01 | 100% | 63 | https://tokenprice.cc/llm-gateway/new-050602-xyz |
+| 5 | 百川汇智API | rivernexus.vip | ¥0.2 | ¥1 | ¥0.01 | 100% | 63 | https://tokenprice.cc/llm-gateway/rivernexus-vip |
+| 6 | AIGC Pro | eo.aigcpro.org | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/eo-aigcpro-org |
+| 7 | apikl.ai | api.apikl.ai | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/apikl-ai |
+| 8 | CodePlan | codeplan.codes | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/codeplan-codes |
+| 9 | CVAPI | cvapi.vip | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/cvapi-vip |
+| 10 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | ¥0.01 | 100% | 62 | https://tokenprice.cc/llm-gateway/deepkey-top |
 
 ## 价格最低的前 30 名
 
@@ -43,8 +43,8 @@ permalink: /relay/codex/
 | 官方合作（固定在最前，不占名次） | 卡拉 Khala | khala.online | ¥0.16 | ¥0.8 | 0.08x | ¥0.008 | ¥0.64 | ¥3.2 | 100% |
 | 官方合作（固定在最前，不占名次） | CodeKey | codekey.ai | ¥0.12 | ¥0.6 | 0.06x | — | ¥0.48 | ¥2.4 | 100% |
 | 官方合作（固定在最前，不占名次） | MyToken API | mytk.lol | ¥0.24 | ¥1.2 | 0.12x | ¥0.024 | ¥0.96 | ¥4.8 | 100% |
-| 官方合作（固定在最前，不占名次） | 水滴API | api.openkun.xyz | ¥0.16 | ¥0.8 | 0.08x | ¥0.008 | ¥0.64 | ¥3.2 | 100% |
-| 1 | ModelGateway | www.modelgateway.co | ¥0.2 | ¥0.2 | 0.1x | — | ¥0.8 | ¥0.8 | 100% |
+| 官方合作（固定在最前，不占名次） | 水滴API | api.openkun.xyz | ¥0.16 | ¥0.8 | 0.08x | ¥0.008 | ¥0.4 | ¥2 | 100% |
+| 1 | ModelGateway | www.modelgateway.co | ¥0.2 | ¥0.2 | 0.1x | — | ¥0.8 | ¥0.8 | 91% |
 | 2 | 飞速API | flyapi.pro | ¥0.2 | ¥0.75 | 0.1x | ¥0.01 | ¥1.6 | ¥6 | 100% |
 | 3 | Pixel API | api.ai-pixel.online | ¥0.2 | ¥0.75 | 0.1x | ¥0.01 | ¥0.8 | ¥3 | 100% |
 | 4 | AIGC Pro | eo.aigcpro.org | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
@@ -61,13 +61,13 @@ permalink: /relay/codex/
 | 15 | deepkey.top | deepkey.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 | 16 | Desuwa小站 | aiapi.satoharakumi.com | ¥0.2 | ¥1 | 0.1x | ¥0.25 | ¥0.8 | ¥4 | 100% |
 | 17 | DuckCoding | www.duckcoding.ai | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 18 | EthanCode | api.ethancode.xyz | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 19 | Feng API | fengai.cloud | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 20 | fluxionai.space | fluxionai.space | ¥0.2 | ¥1 | 0.1x | — | ¥0.8 | ¥4 | 100% |
-| 21 | GreatWall Link | gwlink.cc | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 22 | iMiss | imiss.site | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 23 | key智API | aitokey.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
-| 24 | Lbwnb API | lbwcxknb.vip | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 18 | Feng API | fengai.cloud | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 19 | fluxionai.space | fluxionai.space | ¥0.2 | ¥1 | 0.1x | — | ¥0.8 | ¥4 | 100% |
+| 20 | GreatWall Link | gwlink.cc | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 21 | iMiss | imiss.site | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 22 | key智API | aitokey.top | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 23 | Lbwnb API | lbwcxknb.vip | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
+| 24 | LingxiCode | new.050602.xyz | ¥0.2 | ¥1 | 0.1x | ¥0.01 | ¥0.8 | ¥4 | 100% |
 
 完整榜单：[https://tokenprice.cc/relay/codex](https://tokenprice.cc/relay/codex)
 

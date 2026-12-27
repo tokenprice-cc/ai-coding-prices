@@ -1,38 +1,38 @@
 ---
 title: "Claude Code 中转站推荐（每日更新）"
-description: "1,520 家 API 中转站按 Claude Code 实际调用的 Opus 5.6、Sonnet 5.6 每百万词元人民币价格排名。"
+description: "1,560 家 API 中转站按 Claude Code 实际调用的 Opus 5.6、Sonnet 5.6 每百万词元人民币价格排名。"
 permalink: /relay/claude-code/
 ---
 
 # Claude Code 中转站推荐与价格榜
 
-> 1,520 家 API 中转站按 Claude Code 实际调用的 Opus 5.6、Sonnet 5.6 每百万词元人民币价格排名。
+> 1,560 家 API 中转站按 Claude Code 实际调用的 Opus 5.6、Sonnet 5.6 每百万词元人民币价格排名。
 
-数据更新：2026-12-26 15:30（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/claude-code)
+数据更新：2026-12-27 15:12（北京时间） · 数据来自 [TokenPrice](https://tokenprice.cc/relay/claude-code)
 
 ## Claude Code 常用模型每百万词元价格（人民币）
 
 | 模型 | 官方输入 | 官方输出 | 官方缓存读取 | 中转最低输入 | 中转最低输出 | 中转中位输入 | 中转中位输出 | 有报价的站点 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Opus 5.6 | ¥26.8 | ¥133.8 | ¥1.34 | ¥0.895 | ¥4.48 | ¥5.2 | ¥26 | 1520 |
-| Sonnet 5.6 | ¥13.4 | ¥66.9 | ¥0.669 | ¥0.448 | ¥2.24 | ¥2.6 | ¥13 | 1479 |
-| Haiku 5.5 | ¥0.669 | ¥3.34 | ¥0.067 | ¥0.01 | ¥0.051 | ¥0.108 | ¥0.54 | 1996 |
-| Fable 5.2 | ¥53.5 | ¥267.5 | ¥1.34 | ¥1.92 | ¥9.6 | ¥9.6 | ¥48 | 2046 |
+| Opus 5.6 | ¥26.8 | ¥133.8 | ¥1.34 | ¥0.895 | ¥4.48 | ¥5.2 | ¥26 | 1560 |
+| Sonnet 5.6 | ¥13.4 | ¥66.9 | ¥0.669 | ¥0.3 | ¥1.5 | ¥2.6 | ¥13 | 1521 |
+| Haiku 5.5 | ¥0.669 | ¥3.35 | ¥0.067 | ¥0.015 | ¥0.075 | ¥0.104 | ¥0.522 | 2009 |
+| Fable 5.2 | ¥53.5 | ¥267.6 | ¥1.34 | ¥1.92 | ¥9.6 | ¥9.6 | ¥48 | 2066 |
 
 ## Claude Code 中转站精选推荐
 
 | # | 站点 | 网址 | Opus 5.6 输入 | Opus 5.6 输出 | 缓存读取 | 可用性 | 收录天数 | 详情 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | API Thật | apithat.dev | ¥1.05 | ¥5.23 | ¥0.052 | 100% | 62 | https://tokenprice.cc/llm-gateway/apithat-dev |
-| 2 | 88API | api.88api.shop | ¥1.06 | ¥5.29 | ¥0.053 | 100% | 62 | https://tokenprice.cc/llm-gateway/88api-shop |
-| 3 | 梨子中转API | youziapi.com | ¥1.06 | ¥5.29 | ¥0.053 | 100% | 62 | https://tokenprice.cc/llm-gateway/youziapi-com |
-| 4 | Buzz · AI | buzzai.cc | ¥1.08 | ¥5.4 | ¥0.054 | 100% | 63 | https://tokenprice.cc/llm-gateway/buzzai-cc |
-| 5 | 聚道云AI | aijudaoyun.com | ¥1.09 | ¥5.44 | ¥0.054 | 100% | 62 | https://tokenprice.cc/llm-gateway/aijudaoyun-com |
-| 6 | 无限API | infai.cc | ¥1.12 | ¥5.58 | ¥0.056 | 100% | 63 | https://tokenprice.cc/llm-gateway/infai-cc |
-| 7 | OpenLux | api.openlux.ai | ¥1.18 | ¥5.88 | ¥0.059 | 100% | 62 | https://tokenprice.cc/llm-gateway/openlux-ai |
-| 8 | Call API | callapi.top | ¥1.2 | ¥6 | ¥0.06 | 100% | 62 | https://tokenprice.cc/llm-gateway/callapi-top |
-| 9 | deepkey.top | deepkey.top | ¥1.2 | ¥6 | ¥0.06 | 100% | 62 | https://tokenprice.cc/llm-gateway/deepkey-top |
-| 10 | MiloRouter | milorouter.com | ¥1.2 | ¥6 | ¥0.06 | 100% | 62 | https://tokenprice.cc/llm-gateway/milorouter-com |
+| 1 | API Thật | apithat.dev | ¥1.05 | ¥5.23 | ¥0.052 | 100% | 63 | https://tokenprice.cc/llm-gateway/apithat-dev |
+| 2 | 88API | api.88api.shop | ¥1.06 | ¥5.29 | ¥0.053 | 100% | 63 | https://tokenprice.cc/llm-gateway/88api-shop |
+| 3 | 梨子中转API | youziapi.com | ¥1.06 | ¥5.29 | ¥0.053 | 100% | 63 | https://tokenprice.cc/llm-gateway/youziapi-com |
+| 4 | Buzz · AI | buzzai.cc | ¥1.08 | ¥5.4 | ¥0.054 | 100% | 64 | https://tokenprice.cc/llm-gateway/buzzai-cc |
+| 5 | 聚道云AI | aijudaoyun.com | ¥1.09 | ¥5.44 | ¥0.054 | 100% | 63 | https://tokenprice.cc/llm-gateway/aijudaoyun-com |
+| 6 | 无限API | infai.cc | ¥1.12 | ¥5.58 | ¥0.056 | 100% | 64 | https://tokenprice.cc/llm-gateway/infai-cc |
+| 7 | OpenLux | api.openlux.ai | ¥1.18 | ¥5.88 | ¥0.059 | 100% | 63 | https://tokenprice.cc/llm-gateway/openlux-ai |
+| 8 | Call API | callapi.top | ¥1.2 | ¥6 | ¥0.06 | 100% | 63 | https://tokenprice.cc/llm-gateway/callapi-top |
+| 9 | deepkey.top | deepkey.top | ¥1.2 | ¥6 | ¥0.06 | 100% | 63 | https://tokenprice.cc/llm-gateway/deepkey-top |
+| 10 | LLM Hub | claude.llmhub.ltd | ¥1.2 | ¥6 | ¥0.06 | 100% | 63 | https://tokenprice.cc/llm-gateway/claude-llmhub-ltd |
 
 ## 价格最低的前 30 名
 
@@ -46,11 +46,11 @@ permalink: /relay/claude-code/
 | 官方合作（固定在最前，不占名次） | 水滴API | api.openkun.xyz | ¥4.8 | ¥24 | 1.2x | ¥0.24 | ¥2.4 | ¥12 | 100% |
 | 1 | 主站（建议转国际站） | api.aabao.ai | ¥0.895 | ¥4.48 | 0.22x | ¥0.045 | ¥0.448 | ¥2.24 | 100% |
 | 2 | 省省AI | tokenshengsheng.com | ¥0.9 | ¥4.5 | 0.23x | ¥0.045 | ¥0.45 | ¥2.25 | 100% |
-| 3 | ModuRelay | ai.zhihengxiangyu.com | ¥0.9 | ¥4.5 | 0.23x | ¥0.045 | ¥0.45 | ¥2.25 | 90% |
+| 3 | ModuRelay | ai.zhihengxiangyu.com | ¥0.9 | ¥4.5 | 0.23x | ¥0.045 | ¥0.45 | ¥2.25 | 97% |
 | 4 | AI Models | sucloud.vip | ¥0.918 | ¥4.59 | 0.23x | ¥0.046 | ¥0.459 | ¥2.29 | 100% |
 | 5 | 范尼 API | funnyskill.com | ¥0.918 | ¥4.59 | 0.23x | ¥0.046 | ¥0.459 | ¥2.29 | 100% |
 | 6 | TK API | ai.tkapi.site | ¥0.92 | ¥4.6 | 0.23x | ¥0.046 | ¥0.46 | ¥2.3 | 100% |
-| 7 | Anyapi.vip | www.anyapi.vip | ¥0.932 | ¥4.66 | 0.23x | ¥0.047 | ¥0.466 | ¥2.33 | 100% |
+| 7 | Anyapi.vip | anyapi.uk | ¥0.932 | ¥4.66 | 0.23x | ¥0.047 | ¥0.466 | ¥2.33 | 100% |
 | 8 | NodAPI | nodapi.com | ¥0.932 | ¥4.66 | 0.23x | ¥0.047 | ¥0.466 | ¥2.33 | 100% |
 | 9 | 办办API | api.banban.plus | ¥0.959 | ¥4.79 | 0.24x | ¥0.048 | ¥0.479 | ¥2.4 | 100% |
 | 10 | 空寂AI | direct.kongji.org | ¥0.96 | ¥4.8 | 0.24x | ¥0.048 | ¥0.48 | ¥2.4 | 100% |
@@ -62,12 +62,12 @@ permalink: /relay/claude-code/
 | 16 | 西瓜皮API | xiguapi.icu | ¥0.988 | ¥4.94 | 0.25x | ¥0.049 | ¥0.494 | ¥2.47 | 100% |
 | 17 | UNIKEY | getunikey.ai | ¥1 | ¥2 | 0.25x | — | — | — | 100% |
 | 18 | Aitrst | hk.aitrst.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
-| 19 | Sixoner AI中转站 | sub.sixoner.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
-| 20 | Token 88 | t8api.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
-| 21 | YUapi | yuaiapi.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
-| 22 | 码愿 WishToApp | sub2api.wishtoapp.com | ¥1 | ¥5 | 0.25x | — | ¥0.5 | ¥2.5 | 100% |
-| 23 | Modelflare | origin.modelflare.dev | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
-| 24 | Star API | api.stellaisle.com | ¥1 | ¥5 | 0.25x | ¥0.05 | — | — | 100% |
+| 19 | KiosAPI | kiosapi.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
+| 20 | Sixoner AI中转站 | sub.sixoner.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
+| 21 | Token 88 | t8api.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
+| 22 | YUapi | yuaiapi.com | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
+| 23 | 码愿 WishToApp | sub2api.wishtoapp.com | ¥1 | ¥5 | 0.25x | — | ¥0.5 | ¥2.5 | 100% |
+| 24 | Modelflare | origin.modelflare.dev | ¥1 | ¥5 | 0.25x | ¥0.05 | ¥0.5 | ¥2.5 | 100% |
 
 完整榜单：[https://tokenprice.cc/relay/claude-code](https://tokenprice.cc/relay/claude-code)
 
